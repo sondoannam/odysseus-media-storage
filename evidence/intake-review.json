@@ -1,0 +1,38 @@
+{
+  "id": "turn-wood",
+  "title": "turn wood soft mix",
+  "kind": "sfx",
+  "tags": [
+    "turn",
+    "soft",
+    "speech",
+    "warm"
+  ],
+  "notes": "Lower level and less low-frequency weight than v1; compare on small speakers.",
+  "durationMs": 240,
+  "derivesFrom": [
+    "turn-wood@1"
+  ],
+  "generation": {
+    "tool": "FFmpeg",
+    "recipe": "volume=0.78,highpass=f=105"
+  },
+  "rights": {
+    "basis": "owned",
+    "source": "studio:odysseus-media-storage/derived-from-turn-wood-v1",
+    "commercial": true,
+    "platforms": [
+      "youtube",
+      "tiktok"
+    ],
+    "credit": ""
+  },
+  "file": {
+    "name": "turn-wood--v2.wav",
+    "driveId": "1Ggq4alXeSIwNjllTof9NCD12O98WxR6T",
+    "sha256": "8ac6f824bfd31443d044186a9ffdcca6ddd5659692c85afc00ebf4654c456f6e",
+    "bytes": 11598
+  },
+  "v": 2,
+  "status": "review"
+}

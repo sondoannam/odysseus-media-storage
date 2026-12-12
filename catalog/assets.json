@@ -1,0 +1,888 @@
+[
+  {
+    "id": "turn-glass",
+    "v": 1,
+    "title": "turn glass",
+    "kind": "sfx",
+    "tags": [
+      "turn",
+      "soft",
+      "bright",
+      "speech"
+    ],
+    "notes": "A short glassy cue with a soft onset. Try against a voice track before raising gain.",
+    "durationMs": 340,
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "turn-glass--v1.wav",
+      "sha256": "44e17baa4c357b9122264c433a6899fe5a4f6589c3b79856417a807d4b49e985",
+      "bytes": 16364,
+      "driveId": "12HUJ54mfP6ODdsdbFFNNsYgmXDY4Txhw"
+    }
+  },
+  {
+    "id": "turn-wood",
+    "v": 1,
+    "title": "turn wood",
+    "kind": "sfx",
+    "tags": [
+      "turn",
+      "soft",
+      "warm",
+      "speech"
+    ],
+    "notes": "Low wooden pulse; less bright than glass; useful for calm prompts.",
+    "durationMs": 240,
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "turn-wood--v1.wav",
+      "sha256": "79088e627fd3a64f27ff57072223d92b5abe1f2fabe60dd189891a1e9b23bc0e",
+      "bytes": 11564,
+      "driveId": "1GxZCe9egC-js6x01eHpkncR7IXxLtUDr"
+    }
+  },
+  {
+    "id": "turn-breath",
+    "v": 1,
+    "title": "turn breath",
+    "kind": "sfx",
+    "tags": [
+      "turn",
+      "soft",
+      "calm",
+      "speech"
+    ],
+    "notes": "Low-level soft synth cue for reflective beats; preview on a phone speaker.",
+    "durationMs": 430,
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "turn-breath--v1.wav",
+      "sha256": "77158729ac8e77d45b359075356fb5e6505aa4158ace4e07eb3b7c27a733d42b",
+      "bytes": 20684,
+      "driveId": "11-Tp2B2GWvCua7SdUZVVi7EcziL197fi"
+    }
+  },
+  {
+    "id": "done-rise",
+    "v": 1,
+    "title": "done rise",
+    "kind": "sfx",
+    "tags": [
+      "reward",
+      "bright",
+      "transition"
+    ],
+    "notes": "Two pitched accents signal completion rather than an invitation to speak.",
+    "durationMs": 550,
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "done-rise--v1.wav",
+      "sha256": "a39cae952fbe214e216aaf0f0d03f023a3dacf3618df0e3b8e3d94cfcfd01c4c",
+      "bytes": 26444,
+      "driveId": "1scu9c2KkfgnA_tCr64KL_kcK_ppjwe8b"
+    }
+  },
+  {
+    "id": "beat-marker",
+    "v": 1,
+    "title": "beat marker",
+    "kind": "sfx",
+    "tags": [
+      "pulse",
+      "precise",
+      "technical",
+      "transition"
+    ],
+    "notes": "A brief low pulse for numbered steps or clean cut points.",
+    "durationMs": 170,
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "beat-marker--v1.wav",
+      "sha256": "4978ccbebf97d753a53511324066e2605dca16529bbf842bf722700982f269ad",
+      "bytes": 8204,
+      "driveId": "1PVyPqUADvl0vFdKLCF7qTIHaJFVPEpVN"
+    }
+  },
+  {
+    "id": "room-air",
+    "v": 1,
+    "title": "room air",
+    "kind": "ambience",
+    "tags": [
+      "calm",
+      "warm",
+      "speech",
+      "room"
+    ],
+    "notes": "Barely present room-like air to audition under narration.",
+    "durationMs": 8000,
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "room-air--v1.wav",
+      "sha256": "6bfc4867974d8a8ad63fd5d486a99fb5f60b44dcad9a59159f1e5e622c2266ff",
+      "bytes": 384044,
+      "driveId": "1jHFabdxsTfczVzT06I1j770nQ5hKbEiv"
+    }
+  },
+  {
+    "id": "machine-hum",
+    "v": 1,
+    "title": "machine hum",
+    "kind": "ambience",
+    "tags": [
+      "technical",
+      "quiet",
+      "machine",
+      "dark"
+    ],
+    "notes": "Low steady machine-like floor; motif for tools and diagrams.",
+    "durationMs": 8000,
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "machine-hum--v1.wav",
+      "sha256": "a974f66fb41169b4d11b5bd6976ae7e63d29a1ff6b882b558b919979090198b7",
+      "bytes": 384044,
+      "driveId": "1xUI3o_MQLfa6mrD6jD7EIKK9LJtskkUb"
+    }
+  },
+  {
+    "id": "study-warm",
+    "v": 1,
+    "title": "study warm",
+    "kind": "music",
+    "tags": [
+      "calm",
+      "warm",
+      "speech",
+      "study"
+    ],
+    "notes": "Warm original held tones; avoids busy rhythm during practice.",
+    "durationMs": 10000,
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "study-warm--v1.wav",
+      "sha256": "628d4ff2c051b8219afda145970f0ad4e2faacc672090297d4b00c34756fd811",
+      "bytes": 480044,
+      "driveId": "13aJuBwOzOED_hCC4rtf7eIDIxDEd4Qvr"
+    }
+  },
+  {
+    "id": "focus-neutral",
+    "v": 1,
+    "title": "focus neutral",
+    "kind": "music",
+    "tags": [
+      "calm",
+      "quiet",
+      "speech",
+      "study"
+    ],
+    "notes": "Subtle neutral bed, faded edges, designed to sit behind dialogue.",
+    "durationMs": 10000,
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "focus-neutral--v1.wav",
+      "sha256": "774fd1305c387c987108aaff16768a99aee2564f924c1f325dd9bfbc32c9d120",
+      "bytes": 480044,
+      "driveId": "1hgWWXGBfuoERJQ0dcUMO5BzLt5GlzgrH"
+    }
+  },
+  {
+    "id": "night-pulse",
+    "v": 1,
+    "title": "night pulse",
+    "kind": "music",
+    "tags": [
+      "technical",
+      "pulse",
+      "dark",
+      "focus"
+    ],
+    "notes": "Darker harmonic texture for technical beats rather than speaking cues.",
+    "durationMs": 10000,
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "night-pulse--v1.wav",
+      "sha256": "67570efa681d67035a9661c62270291c6e69393f6bbeb7317c1e1bd20f152a8d",
+      "bytes": 480044,
+      "driveId": "1OnBXedzZnWzCQYAW1GYEZdLATgvR4PZb"
+    }
+  },
+  {
+    "id": "background-paper",
+    "v": 1,
+    "title": "background paper",
+    "kind": "image",
+    "tags": [
+      "reading",
+      "warm",
+      "matte",
+      "portrait"
+    ],
+    "notes": "Dark paper-like plate with quiet center; leave contrast for text.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "background-paper--v1.svg",
+      "sha256": "307108a8ad938dcf73fbf958b7f1de641ea765b9d89eae80c7fe5a7b70158e06",
+      "bytes": 346,
+      "driveId": "1jSLk5kIKzmFT6MCmInHb-DCe8TlZb54c"
+    }
+  },
+  {
+    "id": "background-dusk",
+    "v": 1,
+    "title": "background dusk",
+    "kind": "image",
+    "tags": [
+      "reading",
+      "calm",
+      "soft",
+      "portrait"
+    ],
+    "notes": "Low-noise cool gradient with detail below the primary reading area.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "background-dusk--v1.svg",
+      "sha256": "bb946a54130504d533a7129f037c84e62cde6bb79e20cf466f9f4ad3567a9ff6",
+      "bytes": 344,
+      "driveId": "1PJ7pKZhtR6wBAoa0A6OLtsJ-OvyRlEve"
+    }
+  },
+  {
+    "id": "background-grid",
+    "v": 1,
+    "title": "background grid",
+    "kind": "image",
+    "tags": [
+      "technical",
+      "chart",
+      "dark",
+      "portrait"
+    ],
+    "notes": "Spare lower grid for diagrams; keep labels out of its dense corner.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "background-grid--v1.svg",
+      "sha256": "91576acae9155bbed892d7677c07d67d7816da8e737f051ab62d2bdb8ffaa3c5",
+      "bytes": 494,
+      "driveId": "1N6s-hSbuA2CFna-itQ1CliG7uN3Th7la"
+    }
+  },
+  {
+    "id": "recipe-countdown",
+    "v": 1,
+    "title": "recipe countdown",
+    "kind": "recipe",
+    "tags": [
+      "turn",
+      "progress",
+      "timing",
+      "speech"
+    ],
+    "notes": "FFmpeg filtergraph for a six-second visual reply clock, designed for 1080×1920.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "recipe-countdown--v1.ffscript",
+      "sha256": "48f5370f75520c49be58c28ea3c7d1b2dff432a2e9808625656112f8168eaa37",
+      "bytes": 386,
+      "driveId": "1zL4X2NmfP1naTgDHR7u-Zs0pac9idLUo"
+    }
+  },
+  {
+    "id": "recipe-title-fade",
+    "v": 1,
+    "title": "recipe title fade",
+    "kind": "recipe",
+    "tags": [
+      "technical",
+      "title",
+      "transition"
+    ],
+    "notes": "FFmpeg one-input fade recipe for a short title segment.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/original-v1"
+    },
+    "file": {
+      "name": "recipe-title-fade--v1.ffscript",
+      "sha256": "8a58eadb25677a25e16226bdc2d4406b804991cd196ab59e5f97c38b7c18cdd4",
+      "bytes": 129,
+      "driveId": "1gEmfuBnpT4E7BKmlDqHVt7dwrBH-rXjF"
+    }
+  },
+  {
+    "id": "icon-mic",
+    "v": 1,
+    "title": "Lucide · mic",
+    "kind": "icon",
+    "tags": [
+      "speech",
+      "turn",
+      "role"
+    ],
+    "notes": "Lucide stroke icon. Preview at intended size; use as a supplementary cue, not the only instruction.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lucide contributors; see bundled Lucide license notices (ISC and applicable MIT notice).",
+      "basis": "isc",
+      "source": "https://github.com/lucide-icons/lucide/blob/bc3f40176b3c9a1a1a926652a1c4de414d8d6356/icons/mic.svg",
+      "notice": "ISC License\n\nCopyright (c) 2026 Lucide Icons and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n\n---\n\nThe following Lucide icons are derived from the Feather project:\n\nairplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out\n\nThe MIT License (MIT) (for the icons listed above)\n\nCopyright (c) 2013-present Cole Bemis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "file": {
+      "name": "icon-mic--v1.svg",
+      "sha256": "9b940cd735d1ffa270ba670c4e677d9a09400f3fa81d6b3f405b12a3b67a59a8",
+      "bytes": 326,
+      "driveId": "12I8May7hBeKUBxfoWGUjMEG-Uyl58UVD"
+    }
+  },
+  {
+    "id": "icon-timer",
+    "v": 1,
+    "title": "Lucide · timer",
+    "kind": "icon",
+    "tags": [
+      "timing",
+      "turn",
+      "progress"
+    ],
+    "notes": "Lucide stroke icon. Preview at intended size; use as a supplementary cue, not the only instruction.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lucide contributors; see bundled Lucide license notices (ISC and applicable MIT notice).",
+      "basis": "isc",
+      "source": "https://github.com/lucide-icons/lucide/blob/bc3f40176b3c9a1a1a926652a1c4de414d8d6356/icons/timer.svg",
+      "notice": "ISC License\n\nCopyright (c) 2026 Lucide Icons and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n\n---\n\nThe following Lucide icons are derived from the Feather project:\n\nairplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out\n\nThe MIT License (MIT) (for the icons listed above)\n\nCopyright (c) 2013-present Cole Bemis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "file": {
+      "name": "icon-timer--v1.svg",
+      "sha256": "6771297be65225d462c930865b6f9ee1617aa453885be4c8116a7512a77ac2b6",
+      "bytes": 327,
+      "driveId": "13VQu_wlkHWHP2HbeLrBYU83WM_frqCu-"
+    }
+  },
+  {
+    "id": "icon-headphones",
+    "v": 1,
+    "title": "Lucide · headphones",
+    "kind": "icon",
+    "tags": [
+      "speech",
+      "listen",
+      "audio"
+    ],
+    "notes": "Lucide stroke icon. Preview at intended size; use as a supplementary cue, not the only instruction.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lucide contributors; see bundled Lucide license notices (ISC and applicable MIT notice).",
+      "basis": "isc",
+      "source": "https://github.com/lucide-icons/lucide/blob/bc3f40176b3c9a1a1a926652a1c4de414d8d6356/icons/headphones.svg",
+      "notice": "ISC License\n\nCopyright (c) 2026 Lucide Icons and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n\n---\n\nThe following Lucide icons are derived from the Feather project:\n\nairplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out\n\nThe MIT License (MIT) (for the icons listed above)\n\nCopyright (c) 2013-present Cole Bemis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "file": {
+      "name": "icon-headphones--v1.svg",
+      "sha256": "7719585dafa921805aefc21fc3262bbcc621507610a653b84e1632236650b35a",
+      "bytes": 347,
+      "driveId": "1txyN6l8KYEdrtio0uZ1Q0KmSA7ldE7WN"
+    }
+  },
+  {
+    "id": "icon-audio-lines",
+    "v": 1,
+    "title": "Lucide · audio-lines",
+    "kind": "icon",
+    "tags": [
+      "speech",
+      "audio",
+      "listen"
+    ],
+    "notes": "Lucide stroke icon. Preview at intended size; use as a supplementary cue, not the only instruction.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lucide contributors; see bundled Lucide license notices (ISC and applicable MIT notice).",
+      "basis": "isc",
+      "source": "https://github.com/lucide-icons/lucide/blob/bc3f40176b3c9a1a1a926652a1c4de414d8d6356/icons/audio-lines.svg",
+      "notice": "ISC License\n\nCopyright (c) 2026 Lucide Icons and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n\n---\n\nThe following Lucide icons are derived from the Feather project:\n\nairplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out\n\nThe MIT License (MIT) (for the icons listed above)\n\nCopyright (c) 2013-present Cole Bemis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "file": {
+      "name": "icon-audio-lines--v1.svg",
+      "sha256": "3942b8a5d6bccc927a55f857f0d44b90e2663470cd2d569000c9b60c37578dfa",
+      "bytes": 349,
+      "driveId": "1aEj9buF8_eAbkv0QWVVAb4kISgS0ljBJ"
+    }
+  },
+  {
+    "id": "icon-play",
+    "v": 1,
+    "title": "Lucide · play",
+    "kind": "icon",
+    "tags": [
+      "start",
+      "transition",
+      "media"
+    ],
+    "notes": "Lucide stroke icon. Preview at intended size; use as a supplementary cue, not the only instruction.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lucide contributors; see bundled Lucide license notices (ISC and applicable MIT notice).",
+      "basis": "isc",
+      "source": "https://github.com/lucide-icons/lucide/blob/bc3f40176b3c9a1a1a926652a1c4de414d8d6356/icons/play.svg",
+      "notice": "ISC License\n\nCopyright (c) 2026 Lucide Icons and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n\n---\n\nThe following Lucide icons are derived from the Feather project:\n\nairplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out\n\nThe MIT License (MIT) (for the icons listed above)\n\nCopyright (c) 2013-present Cole Bemis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "file": {
+      "name": "icon-play--v1.svg",
+      "sha256": "d7c34786135922a92b6896f6c2384ceeb0346afbf6041dc79982011411409833",
+      "bytes": 306,
+      "driveId": "1Mx0c136z3CaBGNzMHrdm0x72Ki5qOsAY"
+    }
+  },
+  {
+    "id": "icon-circle-check",
+    "v": 1,
+    "title": "Lucide · circle-check",
+    "kind": "icon",
+    "tags": [
+      "done",
+      "progress",
+      "success"
+    ],
+    "notes": "Lucide stroke icon. Preview at intended size; use as a supplementary cue, not the only instruction.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lucide contributors; see bundled Lucide license notices (ISC and applicable MIT notice).",
+      "basis": "isc",
+      "source": "https://github.com/lucide-icons/lucide/blob/bc3f40176b3c9a1a1a926652a1c4de414d8d6356/icons/circle-check.svg",
+      "notice": "ISC License\n\nCopyright (c) 2026 Lucide Icons and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n\n---\n\nThe following Lucide icons are derived from the Feather project:\n\nairplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out\n\nThe MIT License (MIT) (for the icons listed above)\n\nCopyright (c) 2013-present Cole Bemis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "file": {
+      "name": "icon-circle-check--v1.svg",
+      "sha256": "9711e045a5999f8a3b0782eb88e09b04e0559bc7b379dcc0a4ae645223e10345",
+      "bytes": 278,
+      "driveId": "1nkr78b5z1aDkXx1yO1TWnebFzIzgZk44"
+    }
+  },
+  {
+    "id": "icon-scan-line",
+    "v": 1,
+    "title": "Lucide · scan-line",
+    "kind": "icon",
+    "tags": [
+      "technical",
+      "focus",
+      "chart"
+    ],
+    "notes": "Lucide stroke icon. Preview at intended size; use as a supplementary cue, not the only instruction.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lucide contributors; see bundled Lucide license notices (ISC and applicable MIT notice).",
+      "basis": "isc",
+      "source": "https://github.com/lucide-icons/lucide/blob/bc3f40176b3c9a1a1a926652a1c4de414d8d6356/icons/scan-line.svg",
+      "notice": "ISC License\n\nCopyright (c) 2026 Lucide Icons and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n\n---\n\nThe following Lucide icons are derived from the Feather project:\n\nairplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out\n\nThe MIT License (MIT) (for the icons listed above)\n\nCopyright (c) 2013-present Cole Bemis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "file": {
+      "name": "icon-scan-line--v1.svg",
+      "sha256": "d17ec0ebae568a92e18e18968bb85658fec088bc3d97b92b729df6f7f9c4848e",
+      "bytes": 390,
+      "driveId": "1n6r8sOOY2OLnyA8HzTD8vLVmxIMd1RdW"
+    }
+  },
+  {
+    "id": "icon-aperture",
+    "v": 1,
+    "title": "Lucide · aperture",
+    "kind": "icon",
+    "tags": [
+      "technical",
+      "visual",
+      "camera"
+    ],
+    "notes": "Lucide stroke icon. Preview at intended size; use as a supplementary cue, not the only instruction.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lucide contributors; see bundled Lucide license notices (ISC and applicable MIT notice).",
+      "basis": "isc",
+      "source": "https://github.com/lucide-icons/lucide/blob/bc3f40176b3c9a1a1a926652a1c4de414d8d6356/icons/aperture.svg",
+      "notice": "ISC License\n\nCopyright (c) 2026 Lucide Icons and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n\n---\n\nThe following Lucide icons are derived from the Feather project:\n\nairplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out\n\nThe MIT License (MIT) (for the icons listed above)\n\nCopyright (c) 2013-present Cole Bemis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "file": {
+      "name": "icon-aperture--v1.svg",
+      "sha256": "4bf4b9978b6f9eeb4421e70762b1bbc70a98ed5bd92e5382f1cd7f72cb5e2252",
+      "bytes": 440,
+      "driveId": "1nYfy8DBpf428kjd29mKSqoJtrW8fO_qB"
+    }
+  },
+  {
+    "id": "icon-sparkles",
+    "v": 1,
+    "title": "Lucide · sparkles",
+    "kind": "icon",
+    "tags": [
+      "reward",
+      "highlight",
+      "flair"
+    ],
+    "notes": "Lucide stroke icon. Preview at intended size; use as a supplementary cue, not the only instruction.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lucide contributors; see bundled Lucide license notices (ISC and applicable MIT notice).",
+      "basis": "isc",
+      "source": "https://github.com/lucide-icons/lucide/blob/bc3f40176b3c9a1a1a926652a1c4de414d8d6356/icons/sparkles.svg",
+      "notice": "ISC License\n\nCopyright (c) 2026 Lucide Icons and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n\n---\n\nThe following Lucide icons are derived from the Feather project:\n\nairplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out\n\nThe MIT License (MIT) (for the icons listed above)\n\nCopyright (c) 2013-present Cole Bemis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "file": {
+      "name": "icon-sparkles--v1.svg",
+      "sha256": "f5499f33f09d7158151e9bd2ec0faf79ff8fb57292f84fdd7286d96d0f0424d8",
+      "bytes": 567,
+      "driveId": "1yXyTZ3Oxfw3mIlCXA0_xSs-WxhdqHBtV"
+    }
+  },
+  {
+    "id": "icon-orbit",
+    "v": 1,
+    "title": "Lucide · orbit",
+    "kind": "icon",
+    "tags": [
+      "technical",
+      "theme",
+      "visual"
+    ],
+    "notes": "Lucide stroke icon. Preview at intended size; use as a supplementary cue, not the only instruction.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lucide contributors; see bundled Lucide license notices (ISC and applicable MIT notice).",
+      "basis": "isc",
+      "source": "https://github.com/lucide-icons/lucide/blob/bc3f40176b3c9a1a1a926652a1c4de414d8d6356/icons/orbit.svg",
+      "notice": "ISC License\n\nCopyright (c) 2026 Lucide Icons and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n\n---\n\nThe following Lucide icons are derived from the Feather project:\n\nairplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out\n\nThe MIT License (MIT) (for the icons listed above)\n\nCopyright (c) 2013-present Cole Bemis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "file": {
+      "name": "icon-orbit--v1.svg",
+      "sha256": "e2b8b7d7f82044181860cbc2dab9b7e8d3c4778fbbce9a62f5c4038175f4faf4",
+      "bytes": 418,
+      "driveId": "1KGhb5QLZEBY4mLiLQhYK5HbjK7uISGqg"
+    }
+  },
+  {
+    "id": "font-inter",
+    "v": 1,
+    "title": "Inter",
+    "kind": "font",
+    "tags": [
+      "reading",
+      "technical",
+      "text",
+      "neutral"
+    ],
+    "notes": "A neutral UI face for numbers and small labels.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Inter project authors • SIL Open Font License 1.1",
+      "basis": "ofl-1.1",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/inter",
+      "notice": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+    },
+    "file": {
+      "name": "font-inter--v1.ttf",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+      "bytes": 876576,
+      "driveId": "1vSkBgNwS-i4xebWihYnHGkmhBRh6KG2p"
+    }
+  },
+  {
+    "id": "font-lexend",
+    "v": 1,
+    "title": "Lexend",
+    "kind": "font",
+    "tags": [
+      "reading",
+      "speech",
+      "text",
+      "soft"
+    ],
+    "notes": "Wider letterforms; test line breaks and size on the target viewport.",
+    "status": "approved",
+    "reviewEvidence": "Checked pinned source or deterministic recipe; Drive SHA-256 matched local bytes.",
+    "rights": {
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lexend project authors • SIL Open Font License 1.1",
+      "basis": "ofl-1.1",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/lexend",
+      "notice": "Copyright 2018 The Lexend Project Authors (https://github.com/googlefonts/lexend), with Reserved Font Name “RevReading Lexend”.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+    },
+    "file": {
+      "name": "font-lexend--v1.ttf",
+      "sha256": "3add53e641fbc81da64da4bb254285e2831b52b029527bc0714e2b9610832ee6",
+      "bytes": 175756,
+      "driveId": "1oPciWrZDYKdxD0dNZ9FmqL6yk-o3aB2E"
+    }
+  },
+  {
+    "id": "turn-wood",
+    "title": "turn wood soft mix",
+    "kind": "sfx",
+    "tags": [
+      "turn",
+      "soft",
+      "speech",
+      "warm"
+    ],
+    "notes": "Lower level and less low-frequency weight than v1; compare on small speakers.",
+    "durationMs": 240,
+    "derivesFrom": [
+      "turn-wood@1"
+    ],
+    "generation": {
+      "tool": "FFmpeg",
+      "recipe": "volume=0.78,highpass=f=105"
+    },
+    "rights": {
+      "basis": "owned",
+      "source": "studio:odysseus-media-storage/derived-from-turn-wood-v1",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": ""
+    },
+    "file": {
+      "name": "turn-wood--v2.wav",
+      "driveId": "1Ggq4alXeSIwNjllTof9NCD12O98WxR6T",
+      "sha256": "8ac6f824bfd31443d044186a9ffdcca6ddd5659692c85afc00ebf4654c456f6e",
+      "bytes": 11598
+    },
+    "v": 2,
+    "status": "approved",
+    "reviewEvidence": "Private Drive SHA-256 and local bytes agree; derived from original turn-wood@1; WAV decoded successfully; levels lowered via recorded FFmpeg filter."
+  }
+]

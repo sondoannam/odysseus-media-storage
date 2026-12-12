@@ -1,0 +1,3 @@
+# Odysseus Media Storage v1
+A working studio asset warehouse: Git holds reviewable metadata and decisions; private Drive holds immutable numbered file versions. A brief yields filtered, explainable candidates, never a license guarantee. A contributed asset queues for review before routine selection. Packs lock versions, verify bytes, emit credits, and keep the renderer independent.
+Alternatives: Drive-only is low setup but lacks a reviewable search/pack contract; a central DAM service adds operational and access burden. Use the adopted repository harness, Node's standard library, FFmpeg and rclone rather than inventing those layers. No separate Work thread, public file sharing, paid assets, or Media Factory renderer changes.

@@ -1,0 +1,276 @@
+[
+  {
+    "slot": "cue",
+    "options": [
+      {
+        "ref": "turn-breath@1",
+        "id": "turn-breath",
+        "v": 1,
+        "title": "turn breath",
+        "why": "Low-level soft synth cue for reflective beats; preview on a phone speaker.",
+        "matches": [
+          "turn",
+          "soft",
+          "speech"
+        ],
+        "preview": "https://drive.google.com/open?id=11-Tp2B2GWvCua7SdUZVVi7EcziL197fi",
+        "rights": {
+          "commercial": true,
+          "platforms": [
+            "youtube",
+            "tiktok"
+          ],
+          "credit": "",
+          "basis": "owned",
+          "source": "studio:odysseus-media-storage/original-v1"
+        }
+      },
+      {
+        "ref": "turn-glass@1",
+        "id": "turn-glass",
+        "v": 1,
+        "title": "turn glass",
+        "why": "A short glassy cue with a soft onset. Try against a voice track before raising gain.",
+        "matches": [
+          "turn",
+          "soft",
+          "speech"
+        ],
+        "preview": "https://drive.google.com/open?id=12HUJ54mfP6ODdsdbFFNNsYgmXDY4Txhw",
+        "rights": {
+          "commercial": true,
+          "platforms": [
+            "youtube",
+            "tiktok"
+          ],
+          "credit": "",
+          "basis": "owned",
+          "source": "studio:odysseus-media-storage/original-v1"
+        }
+      },
+      {
+        "ref": "turn-wood@2",
+        "id": "turn-wood",
+        "v": 2,
+        "title": "turn wood soft mix",
+        "why": "Lower level and less low-frequency weight than v1; compare on small speakers.",
+        "matches": [
+          "turn",
+          "soft",
+          "speech"
+        ],
+        "preview": "https://drive.google.com/open?id=1Ggq4alXeSIwNjllTof9NCD12O98WxR6T",
+        "rights": {
+          "basis": "owned",
+          "source": "studio:odysseus-media-storage/derived-from-turn-wood-v1",
+          "commercial": true,
+          "platforms": [
+            "youtube",
+            "tiktok"
+          ],
+          "credit": ""
+        }
+      }
+    ]
+  },
+  {
+    "slot": "plate",
+    "options": [
+      {
+        "ref": "background-paper@1",
+        "id": "background-paper",
+        "v": 1,
+        "title": "background paper",
+        "why": "Dark paper-like plate with quiet center; leave contrast for text.",
+        "matches": [
+          "reading",
+          "warm",
+          "portrait"
+        ],
+        "preview": "https://drive.google.com/open?id=1jSLk5kIKzmFT6MCmInHb-DCe8TlZb54c",
+        "rights": {
+          "commercial": true,
+          "platforms": [
+            "youtube",
+            "tiktok"
+          ],
+          "credit": "",
+          "basis": "owned",
+          "source": "studio:odysseus-media-storage/original-v1"
+        }
+      },
+      {
+        "ref": "background-dusk@1",
+        "id": "background-dusk",
+        "v": 1,
+        "title": "background dusk",
+        "why": "Low-noise cool gradient with detail below the primary reading area.",
+        "matches": [
+          "reading",
+          "portrait"
+        ],
+        "preview": "https://drive.google.com/open?id=1PJ7pKZhtR6wBAoa0A6OLtsJ-OvyRlEve",
+        "rights": {
+          "commercial": true,
+          "platforms": [
+            "youtube",
+            "tiktok"
+          ],
+          "credit": "",
+          "basis": "owned",
+          "source": "studio:odysseus-media-storage/original-v1"
+        }
+      },
+      {
+        "ref": "background-grid@1",
+        "id": "background-grid",
+        "v": 1,
+        "title": "background grid",
+        "why": "Spare lower grid for diagrams; keep labels out of its dense corner.",
+        "matches": [
+          "portrait"
+        ],
+        "preview": "https://drive.google.com/open?id=1N6s-hSbuA2CFna-itQ1CliG7uN3Th7la",
+        "rights": {
+          "commercial": true,
+          "platforms": [
+            "youtube",
+            "tiktok"
+          ],
+          "credit": "",
+          "basis": "owned",
+          "source": "studio:odysseus-media-storage/original-v1"
+        }
+      }
+    ]
+  },
+  {
+    "slot": "type",
+    "options": [
+      {
+        "ref": "font-lexend@1",
+        "id": "font-lexend",
+        "v": 1,
+        "title": "Lexend",
+        "why": "Wider letterforms; test line breaks and size on the target viewport.",
+        "matches": [
+          "reading",
+          "speech",
+          "text"
+        ],
+        "preview": "https://drive.google.com/open?id=1oPciWrZDYKdxD0dNZ9FmqL6yk-o3aB2E",
+        "rights": {
+          "commercial": true,
+          "platforms": [
+            "youtube",
+            "tiktok"
+          ],
+          "credit": "Lexend project authors • SIL Open Font License 1.1",
+          "basis": "ofl-1.1",
+          "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/lexend",
+          "notice": "Copyright 2018 The Lexend Project Authors (https://github.com/googlefonts/lexend), with Reserved Font Name “RevReading Lexend”.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+        }
+      },
+      {
+        "ref": "font-inter@1",
+        "id": "font-inter",
+        "v": 1,
+        "title": "Inter",
+        "why": "A neutral UI face for numbers and small labels.",
+        "matches": [
+          "reading",
+          "text"
+        ],
+        "preview": "https://drive.google.com/open?id=1vSkBgNwS-i4xebWihYnHGkmhBRh6KG2p",
+        "rights": {
+          "commercial": true,
+          "platforms": [
+            "youtube",
+            "tiktok"
+          ],
+          "credit": "Inter project authors • SIL Open Font License 1.1",
+          "basis": "ofl-1.1",
+          "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/inter",
+          "notice": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+        }
+      }
+    ]
+  },
+  {
+    "slot": "progress",
+    "options": [
+      {
+        "ref": "recipe-countdown@1",
+        "id": "recipe-countdown",
+        "v": 1,
+        "title": "recipe countdown",
+        "why": "FFmpeg filtergraph for a six-second visual reply clock, designed for 1080×1920.",
+        "matches": [
+          "turn",
+          "progress"
+        ],
+        "preview": "https://drive.google.com/open?id=1zL4X2NmfP1naTgDHR7u-Zs0pac9idLUo",
+        "rights": {
+          "commercial": true,
+          "platforms": [
+            "youtube",
+            "tiktok"
+          ],
+          "credit": "",
+          "basis": "owned",
+          "source": "studio:odysseus-media-storage/original-v1"
+        }
+      }
+    ]
+  },
+  {
+    "slot": "bed",
+    "options": [
+      {
+        "ref": "study-warm@1",
+        "id": "study-warm",
+        "v": 1,
+        "title": "study warm",
+        "why": "Warm original held tones; avoids busy rhythm during practice.",
+        "matches": [
+          "calm",
+          "warm",
+          "speech"
+        ],
+        "preview": "https://drive.google.com/open?id=13aJuBwOzOED_hCC4rtf7eIDIxDEd4Qvr",
+        "rights": {
+          "commercial": true,
+          "platforms": [
+            "youtube",
+            "tiktok"
+          ],
+          "credit": "",
+          "basis": "owned",
+          "source": "studio:odysseus-media-storage/original-v1"
+        }
+      },
+      {
+        "ref": "focus-neutral@1",
+        "id": "focus-neutral",
+        "v": 1,
+        "title": "focus neutral",
+        "why": "Subtle neutral bed, faded edges, designed to sit behind dialogue.",
+        "matches": [
+          "calm",
+          "speech"
+        ],
+        "preview": "https://drive.google.com/open?id=1hgWWXGBfuoERJQ0dcUMO5BzLt5GlzgrH",
+        "rights": {
+          "commercial": true,
+          "platforms": [
+            "youtube",
+            "tiktok"
+          ],
+          "credit": "",
+          "basis": "owned",
+          "source": "studio:odysseus-media-storage/original-v1"
+        }
+      }
+    ]
+  }
+]
