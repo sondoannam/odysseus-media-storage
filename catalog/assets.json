@@ -884,5 +884,1517 @@
     "v": 2,
     "status": "approved",
     "reviewEvidence": "Private Drive SHA-256 and local bytes agree; derived from original turn-wood@1; WAV decoded successfully; levels lowered via recorded FFmpeg filter."
+  },
+  {
+    "id": "kenney-switch-001",
+    "v": 1,
+    "title": "Kenney Switch",
+    "kind": "sfx",
+    "tags": [
+      "toggle",
+      "switch",
+      "ui"
+    ],
+    "notes": "Use with toggles, A/B changes or before/after cuts.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/switch_001.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-switch-001--v1.ogg",
+      "bytes": 6753,
+      "sha256": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa",
+      "driveId": "1gm54W3MpUWY0EItNFTxxQ4avywX-zb9I"
+    },
+    "durationMs": 618,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-glass-001",
+    "v": 1,
+    "title": "Kenney Glass",
+    "kind": "sfx",
+    "tags": [
+      "glass",
+      "accent",
+      "clean"
+    ],
+    "notes": "Use as bright glass accent where the voice is not competing.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/glass_001.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-glass-001--v1.ogg",
+      "bytes": 6103,
+      "sha256": "183eebee20eb0a532b0b85104d139cbf2673eb66d95c3cc733ac9ea98362e7e8",
+      "driveId": "1I6pbx2-rlmcLn-FVETaGCs1yVMjjP1Rq"
+    },
+    "durationMs": 278,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-click-001",
+    "v": 1,
+    "title": "Kenney Click",
+    "kind": "sfx",
+    "tags": [
+      "cut",
+      "click",
+      "ui"
+    ],
+    "notes": "Use to articulate a precise visual change; avoid on every caption.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/click_001.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-click-001--v1.ogg",
+      "bytes": 4876,
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "driveId": "16tbsd4Ju_8aJsynG9g-V-cw9NC1L_BFF"
+    },
+    "durationMs": 100,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-toggle-003",
+    "v": 1,
+    "title": "Kenney Toggle",
+    "kind": "sfx",
+    "tags": [
+      "toggle",
+      "change",
+      "ui"
+    ],
+    "notes": "Alternative cue for state change, separate from button presses.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/toggle_003.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-toggle-003--v1.ogg",
+      "bytes": 8654,
+      "sha256": "7e69aba356d590826cce291bbd9dc6a85d7c53858b0e3712fcad30e1ad080b23",
+      "driveId": "1fcMvfDHgtNWOFH7K4OqieX6ugFMrGvgn"
+    },
+    "durationMs": 139,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-error-001",
+    "v": 1,
+    "title": "Kenney Error",
+    "kind": "sfx",
+    "tags": [
+      "error",
+      "warning",
+      "ui"
+    ],
+    "notes": "Negative state cue; keep distinct from neutral cuts.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/error_001.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-error-001--v1.ogg",
+      "bytes": 7373,
+      "sha256": "46e67425d16339772e8d328fb36a49426c9467418686e11beeb71ff84b0f6433",
+      "driveId": "1mr5A-G_Qf6eQXZAGLZ3udgWSN7iHADr8"
+    },
+    "durationMs": 165,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-drop-002",
+    "v": 1,
+    "title": "Kenney Drop",
+    "kind": "sfx",
+    "tags": [
+      "drop",
+      "impact",
+      "insert"
+    ],
+    "notes": "Pair with placement or card drop, not with constant motion.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/drop_002.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-drop-002--v1.ogg",
+      "bytes": 6411,
+      "sha256": "4ac4d1cef7e936965cbf795852ca2020300b9e2ba7daa59f2bf4f1f7bf416218",
+      "driveId": "1A7vh6EFfKund-EhUl3ctMWaqzwmoByU3"
+    },
+    "durationMs": 191,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-confirmation-001",
+    "v": 1,
+    "title": "Kenney Confirmation",
+    "kind": "sfx",
+    "tags": [
+      "success",
+      "reveal",
+      "ui"
+    ],
+    "notes": "Cue for accepted action or positive reveal.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/confirmation_001.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-confirmation-001--v1.ogg",
+      "bytes": 8968,
+      "sha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a",
+      "driveId": "1t5GWKxNZWZVVwQJ9h1rLYPX8IP3ny9J9"
+    },
+    "durationMs": 290,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-scratch-002",
+    "v": 1,
+    "title": "Kenney Scratch",
+    "kind": "sfx",
+    "tags": [
+      "scratch",
+      "texture",
+      "transition"
+    ],
+    "notes": "Textured movement cue for graphic wipes.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/scratch_002.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-scratch-002--v1.ogg",
+      "bytes": 9319,
+      "sha256": "2b07edafc1f3f49c4813f2b0ae9481c566c1f9962a22d5f5b79da7111e058e56",
+      "driveId": "1EG8dv_8kW8Wky2_hD-hFiA3Fyf3MjHxc"
+    },
+    "durationMs": 139,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-close-002",
+    "v": 1,
+    "title": "Kenney Close",
+    "kind": "sfx",
+    "tags": [
+      "close",
+      "exit",
+      "ui"
+    ],
+    "notes": "Mark closure rather than completion.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/close_002.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-close-002--v1.ogg",
+      "bytes": 14752,
+      "sha256": "bc4279d2bb2bf86592473eab6a8eab55e51b54a8619315000dbd780a83b102d8",
+      "driveId": "13amvBu72Uwp6xjLMxXmzj8gI7S09mbMq"
+    },
+    "durationMs": 314,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-pluck-001",
+    "v": 1,
+    "title": "Kenney Pluck",
+    "kind": "sfx",
+    "tags": [
+      "pluck",
+      "accent",
+      "light"
+    ],
+    "notes": "A musical accent option alongside mechanical UI sounds.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/pluck_001.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-pluck-001--v1.ogg",
+      "bytes": 6317,
+      "sha256": "be97ec4893a02d6eccfb678daa76c83e34cb2583b834ec2593d2641def739fa4",
+      "driveId": "1AE5j_4_7OOTlZ6G-uvmgTgkZgWSqgT0s"
+    },
+    "durationMs": 102,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-open-002",
+    "v": 1,
+    "title": "Kenney Open",
+    "kind": "sfx",
+    "tags": [
+      "open",
+      "reveal",
+      "ui"
+    ],
+    "notes": "Mark opening a card, message or panel.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/open_002.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-open-002--v1.ogg",
+      "bytes": 14975,
+      "sha256": "24ff224fe2c09c6aed1b41249825382dc74cf324b887ff279d8494912ce2beee",
+      "driveId": "1U0AxikWi0tT5oNdiDGKxHGZ89HWBoWlO"
+    },
+    "durationMs": 314,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-scroll-002",
+    "v": 1,
+    "title": "Kenney Scroll",
+    "kind": "sfx",
+    "tags": [
+      "scroll",
+      "motion",
+      "ui"
+    ],
+    "notes": "Use with a controlled scroll or timeline movement.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/scroll_002.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-scroll-002--v1.ogg",
+      "bytes": 24628,
+      "sha256": "6fbcda22bc45349c66f1ba4b56d6c211b12264e83667de4b9af1e4ffcef74be5",
+      "driveId": "11h_EnL8pt7RJqW018chPlLgzXuTOTXs9"
+    },
+    "durationMs": 1000,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-tick-001",
+    "v": 1,
+    "title": "Kenney Tick",
+    "kind": "sfx",
+    "tags": [
+      "tick",
+      "timing",
+      "countdown"
+    ],
+    "notes": "Short cue for markers, edits or countdowns.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/tick_001.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-tick-001--v1.ogg",
+      "bytes": 4497,
+      "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230",
+      "driveId": "1mYVf-jqyo1s5BRQRH_NulG7Gki3HYlAQ"
+    },
+    "durationMs": 23,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "kenney-glitch-001",
+    "v": 1,
+    "title": "Kenney Glitch",
+    "kind": "sfx",
+    "tags": [
+      "glitch",
+      "tech",
+      "transition"
+    ],
+    "notes": "One-off digital interruption or jump between UI states.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "notice": "Interface Sounds (1.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 11-02-2020\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\r\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Kenney",
+      "exactSource": {
+        "archive": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+        "archiveSha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+        "member": "Audio/glitch_001.ogg"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "kenney-glitch-001--v1.ogg",
+      "bytes": 5121,
+      "sha256": "da78c642bbd95da2c364ed0e991ebbfc5a4c0d281165d932b5819e0dd31a39d2",
+      "driveId": "13nm_yPWTgqvI9QOS6LK_N4-BwI5iVNKd"
+    },
+    "durationMs": 20,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "font-ibm-plex-mono",
+    "v": 1,
+    "title": "IBM Plex Mono Regular",
+    "kind": "font",
+    "tags": [
+      "monospace",
+      "code",
+      "data",
+      "vietnamese"
+    ],
+    "notes": "For data cards, terminal-style text or aligned numbers.",
+    "rights": {
+      "basis": "ofl-1.1",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "IBM Plex Mono Regular — Copyright © 2017 IBM Corp. with Reserved Font Name \"Plex\"",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/ibmplexmono",
+      "notice": "Copyright © 2017 IBM Corp. with Reserved Font Name \"Plex\"\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\n\nThis license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Copyright © 2017 IBM Corp. with Reserved Font Name \"Plex\"",
+      "exactSource": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/ibmplexmono/IBMPlexMono-Regular.ttf",
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "fontconfigEnglish": true,
+      "fontconfigVietnamese": true
+    },
+    "file": {
+      "name": "font-ibm-plex-mono--v1.ttf",
+      "bytes": 135580,
+      "sha256": "6a3412f058c7d8dfd9170c41e85ade48e5156ecb89356110ca57a0a27734af46",
+      "driveId": "1R1XBAI0ik93m-D9iKokkA7rkHifwaMsO"
+    },
+    "reviewEvidence": "Verified pinned original TTF and full OFL; fontconfig readback and Drive SHA-256 verified."
+  },
+  {
+    "id": "font-be-vietnam-pro-regular",
+    "v": 1,
+    "title": "Be Vietnam Pro Regular",
+    "kind": "font",
+    "tags": [
+      "caption",
+      "body",
+      "sans",
+      "vietnamese"
+    ],
+    "notes": "Neutral body and captions; keep an ample line height on mobile.",
+    "rights": {
+      "basis": "ofl-1.1",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Be Vietnam Pro Regular — Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro),",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/bevietnampro",
+      "notice": "Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro),\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro),",
+      "exactSource": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/bevietnampro/BeVietnamPro-Regular.ttf",
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "fontconfigEnglish": true,
+      "fontconfigVietnamese": true
+    },
+    "file": {
+      "name": "font-be-vietnam-pro-regular--v1.ttf",
+      "bytes": 132948,
+      "sha256": "cd1ef6e9d7db28ad5cdb88a65ccbe693870e60d340b791f349d248342b4fe4c3",
+      "driveId": "1LfaJwaj1UiQ5-UIp6SB7WxhsV3DGrs3I"
+    },
+    "reviewEvidence": "Verified pinned original TTF and full OFL; fontconfig readback and Drive SHA-256 verified."
+  },
+  {
+    "id": "font-barlow-condensed-bold",
+    "v": 1,
+    "title": "Barlow Condensed Bold",
+    "kind": "font",
+    "tags": [
+      "condensed",
+      "headline",
+      "vertical",
+      "vietnamese"
+    ],
+    "notes": "Narrow bold option for one-screen headlines; not the default body font.",
+    "rights": {
+      "basis": "ofl-1.1",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Barlow Condensed Bold — Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/barlowcondensed",
+      "notice": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
+      "exactSource": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/barlowcondensed/BarlowCondensed-Bold.ttf",
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "fontconfigEnglish": true,
+      "fontconfigVietnamese": true
+    },
+    "file": {
+      "name": "font-barlow-condensed-bold--v1.ttf",
+      "bytes": 109912,
+      "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
+      "driveId": "1NEArhi3cxRf2ZaXtNhMjmQFkl_1ERF8k"
+    },
+    "reviewEvidence": "Verified pinned original TTF and full OFL; fontconfig readback and Drive SHA-256 verified."
+  },
+  {
+    "id": "font-lora-variable",
+    "v": 1,
+    "title": "Lora Variable",
+    "kind": "font",
+    "tags": [
+      "editorial",
+      "serif",
+      "quote",
+      "vietnamese"
+    ],
+    "notes": "Editorial headings or longer quotes; avoid tiny subtitles on busy imagery.",
+    "rights": {
+      "basis": "ofl-1.1",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Lora Variable — Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \"Lora\".",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/lora",
+      "notice": "Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \"Lora\".\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \"Lora\".",
+      "exactSource": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/lora/Lora%5Bwght%5D.ttf",
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "fontconfigEnglish": true,
+      "fontconfigVietnamese": true
+    },
+    "file": {
+      "name": "font-lora-variable--v1.ttf",
+      "bytes": 212196,
+      "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7",
+      "driveId": "1LI2A9djqrZRyPk52ujtvBQCuzxO1oWbS"
+    },
+    "reviewEvidence": "Verified pinned original TTF and full OFL; fontconfig readback and Drive SHA-256 verified."
+  },
+  {
+    "id": "font-space-grotesk-variable",
+    "v": 1,
+    "title": "Space Grotesk Variable",
+    "kind": "font",
+    "tags": [
+      "tech",
+      "display",
+      "headline",
+      "vietnamese"
+    ],
+    "notes": "Technical editorial titles and numerals; test weight support in target editor.",
+    "rights": {
+      "basis": "ofl-1.1",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Space Grotesk Variable — Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/spacegrotesk",
+      "notice": "Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)",
+      "exactSource": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf",
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "fontconfigEnglish": true,
+      "fontconfigVietnamese": true
+    },
+    "file": {
+      "name": "font-space-grotesk-variable--v1.ttf",
+      "bytes": 136676,
+      "sha256": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72",
+      "driveId": "1nM670LqFvmjouV6u9D8hvn2Nn5wkDWKG"
+    },
+    "reviewEvidence": "Verified pinned original TTF and full OFL; fontconfig readback and Drive SHA-256 verified."
+  },
+  {
+    "id": "font-be-vietnam-pro-bold",
+    "v": 1,
+    "title": "Be Vietnam Pro Bold",
+    "kind": "font",
+    "tags": [
+      "headline",
+      "emphasis",
+      "sans",
+      "vietnamese"
+    ],
+    "notes": "Bold partner for consistent title and caption systems.",
+    "rights": {
+      "basis": "ofl-1.1",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Be Vietnam Pro Bold — Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro),",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/bevietnampro",
+      "notice": "Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro),\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro),",
+      "exactSource": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/bevietnampro/BeVietnamPro-Bold.ttf",
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "fontconfigEnglish": true,
+      "fontconfigVietnamese": true
+    },
+    "file": {
+      "name": "font-be-vietnam-pro-bold--v1.ttf",
+      "bytes": 140300,
+      "sha256": "7f738fe5c43c8872807b20e2d30d42163618de8a4daf7f48a939adac32c16847",
+      "driveId": "1xvsY3nYC1a0y8Xdtdv-gK8vwm2r4dT1J"
+    },
+    "reviewEvidence": "Verified pinned original TTF and full OFL; fontconfig readback and Drive SHA-256 verified."
+  },
+  {
+    "id": "font-atkinson-hyperlegible",
+    "v": 1,
+    "title": "Atkinson Hyperlegible Regular",
+    "kind": "font",
+    "tags": [
+      "accessibility",
+      "caption",
+      "body"
+    ],
+    "notes": "For Latin captions where similar glyphs need clear differentiation; check locale before choosing.",
+    "rights": {
+      "basis": "ofl-1.1",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Atkinson Hyperlegible Regular — Copyright 2020 Braille Institute of America, Inc.",
+      "source": "https://github.com/google/fonts/tree/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/atkinsonhyperlegible",
+      "notice": "Copyright 2020 Braille Institute of America, Inc.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Copyright 2020 Braille Institute of America, Inc.",
+      "exactSource": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/atkinsonhyperlegible/AtkinsonHyperlegible-Regular.ttf",
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "fontconfigEnglish": true,
+      "fontconfigVietnamese": false
+    },
+    "file": {
+      "name": "font-atkinson-hyperlegible--v1.ttf",
+      "bytes": 54348,
+      "sha256": "7fb917c89019896d0b52ee84b7cbb3304c18cb90b19a62f5e32712bd23e97669",
+      "driveId": "1Q26N14uA4WLq9Q80VpNAI8yoXFYiCwn_"
+    },
+    "reviewEvidence": "Verified pinned original TTF and full OFL; fontconfig readback and Drive SHA-256 verified."
+  },
+  {
+    "id": "studio-bossa",
+    "v": 1,
+    "title": "8-bit Bossa",
+    "kind": "music",
+    "tags": [
+      "retro",
+      "playful",
+      "bossa"
+    ],
+    "notes": "Retro/light comic rhythm; not a neutral voice bed.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Joth — 8-bit Bossa (CC0 1.0)",
+      "source": "https://opengameart.org/content/bossa-nova"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Joth",
+      "exactSource": {
+        "creatorRelease": "bossa-nova",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "mp3",
+      "channels": 2,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "studio-bossa--v1.mp3",
+      "bytes": 1196325,
+      "sha256": "0ee835fd279ac5fa15f9346744cbafc2ba800c1c0671b78ca9abe2b4353402f7",
+      "driveId": "1_ADa5XgoAp-zX_EEWLYHEs0PP10CdkSm"
+    },
+    "durationMs": 59611,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "studio-unsolved",
+    "v": 1,
+    "title": "Unsolved Investigation",
+    "kind": "music",
+    "tags": [
+      "mystery",
+      "minimal",
+      "documentary"
+    ],
+    "notes": "For a restrained investigative score; check the mix under voice.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "isaiah658 — Unsolved Investigation (CC0 1.0)",
+      "source": "https://opengameart.org/content/unsolved-investigation"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "isaiah658",
+      "exactSource": {
+        "creatorRelease": "unsolved-investigation",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "studio-unsolved--v1.ogg",
+      "bytes": 2200350,
+      "sha256": "2877e423ff90cb99b3082840e66cf79d69a809708466c6f27c750c0e1ce2a912",
+      "driveId": "1oMcR9arULOhV2NIbjEW90zDzXMGxYO0r"
+    },
+    "durationMs": 48000,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "studio-home",
+    "v": 1,
+    "title": "A Place I Call Home",
+    "kind": "music",
+    "tags": [
+      "calm",
+      "warm",
+      "loop"
+    ],
+    "notes": "Warm narrative bed candidate. Recheck the seam after editing.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Juhani Junkala — A Place I Call Home (CC0 1.0)",
+      "source": "https://opengameart.org/content/jrpg-pack-4-calm"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Juhani Junkala",
+      "exactSource": {
+        "creatorRelease": "jrpg-pack-4-calm",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "studio-home--v1.ogg",
+      "bytes": 1499363,
+      "sha256": "650c35e3890f0c2443053701febcc43a0dfac2c30f3f08ada00b5305f58e398f",
+      "driveId": "1c0j86_xJLRM2XgMqoLcZzCor-p283AsT"
+    },
+    "durationMs": 46452,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "studio-star",
+    "v": 1,
+    "title": "Observing the Star",
+    "kind": "music",
+    "tags": [
+      "space",
+      "ambient",
+      "atmosphere"
+    ],
+    "notes": "For sci-fi, slow build or abstract clips.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "yd — Observing the Star (CC0 1.0)",
+      "source": "https://opengameart.org/content/another-space-background-track"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "yd",
+      "exactSource": {
+        "creatorRelease": "another-space-background-track",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "studio-star--v1.ogg",
+      "bytes": 786458,
+      "sha256": "d208059cbe7b21154a9b7844d98ac9ad754617a5a321c5e507d203a907abe665",
+      "driveId": "11cl4FQGBijy_Bv5LqYr8p2FgjkbDNSwL"
+    },
+    "durationMs": 134430,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "studio-forest",
+    "v": 1,
+    "title": "Forest Ambience",
+    "kind": "ambience",
+    "tags": [
+      "forest",
+      "nature",
+      "room-tone"
+    ],
+    "notes": "Natural ambience loop option; check whether it fits the scene perspective.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "TinyWorlds — Forest Ambience (CC0 1.0)",
+      "source": "https://opengameart.org/content/forest-ambience"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "TinyWorlds",
+      "exactSource": {
+        "creatorRelease": "forest-ambience",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "mp3",
+      "channels": 2,
+      "sampleRate": 48000
+    },
+    "file": {
+      "name": "studio-forest--v1.mp3",
+      "bytes": 716670,
+      "sha256": "9850aa1d0d5d66bd9c5daf8bb77c6d852e01f2f4de22f283bd5621e8bed13b75",
+      "driveId": "18YbF9BP-qJuYEnYmN0QnkoOwfX3_wjF2"
+    },
+    "durationMs": 44760,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "noaa-blind-lobster",
+    "v": 1,
+    "title": "Deep sea: blind lobster",
+    "kind": "video",
+    "tags": [
+      "nature",
+      "marine",
+      "documentary",
+      "underwater"
+    ],
+    "notes": "Original source retained for provenance. Use the silent, rebased MP4 version for edits.",
+    "rights": {
+      "basis": "custom",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "NOAA Ocean Exploration — Deep sea: blind lobster",
+      "source": "https://commons.wikimedia.org/wiki/File:Acanthacaris_tenuimana.webm",
+      "notice": "Public-domain NOAA footage, per file attribution and NOAA Ocean Exploration media kit; credit NOAA Ocean Exploration. Separate from CC0."
+    },
+    "status": "reference",
+    "provenance": {
+      "creator": "NOAA Ocean Exploration",
+      "exactSource": {
+        "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Acanthacaris_tenuimana.webm",
+        "rights": "https://oceanexplorer.noaa.gov/about/media-kit/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vp8",
+      "width": 1920,
+      "height": 1080
+    },
+    "file": {
+      "name": "noaa-blind-lobster--v1.webm",
+      "bytes": 31563134,
+      "sha256": "e45de19e395fc24018ff1efa8e5aab4aabfa19527d4d75a8e67bcf6eb4e039af",
+      "driveId": "1Ffn2waHk0uIaDyIiwizfPEyJFS5jOWon"
+    },
+    "reviewEvidence": "Source attribution, file decoded and Drive SHA-256 matched. Not recommended as an editing copy."
+  },
+  {
+    "id": "studio-peace",
+    "v": 1,
+    "title": "Peaceful Days",
+    "kind": "music",
+    "tags": [
+      "calm",
+      "light",
+      "loop"
+    ],
+    "notes": "Alternative for upbeat-but-calm transitions and recurring motifs.",
+    "rights": {
+      "basis": "cc0",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "Juhani Junkala — Peaceful Days (CC0 1.0)",
+      "source": "https://opengameart.org/content/jrpg-pack-4-calm"
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "Juhani Junkala",
+      "exactSource": {
+        "creatorRelease": "jrpg-pack-4-calm",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 44100
+    },
+    "file": {
+      "name": "studio-peace--v1.ogg",
+      "bytes": 1936234,
+      "sha256": "dc4ad1cdf78debc20534fdd391cd2adb94b53cdcfae68ee8ab64ecffd157d170",
+      "driveId": "1AF5t2k6ul1tz02xqregwhJeo3fHTHJH0"
+    },
+    "durationMs": 64000,
+    "reviewEvidence": "Verified creator release and CC0 notice; decoded full file, checked non-silence and matched Drive SHA-256. Audition in context."
+  },
+  {
+    "id": "noaa-seafloor-octopus",
+    "v": 1,
+    "title": "Deep sea: seafloor octopus",
+    "kind": "video",
+    "tags": [
+      "nature",
+      "marine",
+      "documentary",
+      "underwater"
+    ],
+    "notes": "Original source retained for provenance. Use the silent, rebased MP4 version for edits.",
+    "rights": {
+      "basis": "custom",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "NOAA Ocean Exploration — Deep sea: seafloor octopus",
+      "source": "https://commons.wikimedia.org/wiki/File:Graneledone_boreopacifica_seafloor.webm",
+      "notice": "Public-domain NOAA footage, per file attribution and NOAA Ocean Exploration media kit; credit NOAA Ocean Exploration. Separate from CC0."
+    },
+    "status": "reference",
+    "provenance": {
+      "creator": "NOAA Ocean Exploration",
+      "exactSource": {
+        "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Graneledone_boreopacifica_seafloor.webm",
+        "rights": "https://oceanexplorer.noaa.gov/about/media-kit/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vp8",
+      "width": 1920,
+      "height": 1080
+    },
+    "file": {
+      "name": "noaa-seafloor-octopus--v1.webm",
+      "bytes": 15007815,
+      "sha256": "73b31576da3b9348a1c9ad885979e5758870059b076b1d6fa22b0d78cc970652",
+      "driveId": "1XtUJ10scS0gq1z2UzZC8liqZiDE7gAR7"
+    },
+    "reviewEvidence": "Source attribution, file decoded and Drive SHA-256 matched. Not recommended as an editing copy."
+  },
+  {
+    "id": "noaa-medusa",
+    "v": 1,
+    "title": "Deep sea: psychedelic medusa",
+    "kind": "video",
+    "tags": [
+      "nature",
+      "marine",
+      "abstract",
+      "underwater"
+    ],
+    "notes": "Original source retained for provenance. Use the silent, rebased MP4 version for edits.",
+    "rights": {
+      "basis": "custom",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "NOAA Ocean Exploration — Deep sea: psychedelic medusa",
+      "source": "https://commons.wikimedia.org/wiki/File:Okeanos_Explorer_PR_and_USVI_Dive_8-_Psychedelic_Medusa-NOAA-1280x720.webm",
+      "notice": "Public-domain NOAA footage, per file attribution and NOAA Ocean Exploration media kit; credit NOAA Ocean Exploration. Separate from CC0."
+    },
+    "status": "reference",
+    "provenance": {
+      "creator": "NOAA Ocean Exploration",
+      "exactSource": {
+        "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Okeanos_Explorer_PR_and_USVI_Dive_8-_Psychedelic_Medusa-NOAA-1280x720.webm",
+        "rights": "https://oceanexplorer.noaa.gov/about/media-kit/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": true
+    },
+    "technical": {
+      "codec": "vp9",
+      "width": 1280,
+      "height": 720
+    },
+    "file": {
+      "name": "noaa-medusa--v1.webm",
+      "bytes": 14478447,
+      "sha256": "35fecdb5b5df9bb7398eda107abf284e75b7e1c94ddbc9b5f80676f2ad6ca173",
+      "driveId": "1FXXZOhue1cy3gXaprayzjnMbpgwxpX05"
+    },
+    "reviewEvidence": "Source attribution, file decoded and Drive SHA-256 matched. Not recommended as an editing copy."
+  },
+  {
+    "id": "noaa-blind-lobster",
+    "v": 2,
+    "title": "Deep sea: blind lobster",
+    "kind": "video",
+    "tags": [
+      "nature",
+      "marine",
+      "documentary",
+      "underwater"
+    ],
+    "notes": "Close-up of a pale pink animal partially in a burrow; useful as a reveal insert. Silent H.264 landscape edit copy.",
+    "rights": {
+      "basis": "custom",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "NOAA Ocean Exploration — Deep sea: blind lobster (silent 720p edit copy, timing rebased)",
+      "source": "https://commons.wikimedia.org/wiki/File:Acanthacaris_tenuimana.webm",
+      "notice": "Public-domain NOAA footage, per file attribution and NOAA Ocean Exploration media kit; credit NOAA Ocean Exploration. Separate from CC0."
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "NOAA Ocean Exploration",
+      "exactSource": {
+        "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Acanthacaris_tenuimana.webm",
+        "rights": "https://oceanexplorer.noaa.gov/about/media-kit/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": false,
+      "derivedFrom": "noaa-blind-lobster@1",
+      "transform": "video only; timestamps rebased to 0; 720p H.264/yuv420p MP4"
+    },
+    "technical": {
+      "codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "hasAudio": false,
+      "startTimeSeconds": 0
+    },
+    "file": {
+      "driveId": "1n-XXi3K2zos9duN9BWOHGXz6YUECwdny",
+      "name": "noaa-blind-lobster--v2.mp4",
+      "bytes": 28042773,
+      "sha256": "810e02fe3fbb393df671d83194199298ba13082ffc80fd593cee664a3e88fd84"
+    },
+    "durationMs": 38506,
+    "reviewEvidence": "Reviewed individual NOAA attribution and sampled the scene; silent H.264 copy decoded, zero start timestamp and Drive hash verified."
+  },
+  {
+    "id": "noaa-seafloor-octopus",
+    "v": 2,
+    "title": "Deep sea: seafloor octopus",
+    "kind": "video",
+    "tags": [
+      "nature",
+      "marine",
+      "documentary",
+      "underwater"
+    ],
+    "notes": "Close-up seafloor octopus; visible NOAA Ocean Exploration mark in the source. Silent H.264 landscape edit copy.",
+    "rights": {
+      "basis": "custom",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "NOAA Ocean Exploration — Deep sea: seafloor octopus (silent 720p edit copy, timing rebased)",
+      "source": "https://commons.wikimedia.org/wiki/File:Graneledone_boreopacifica_seafloor.webm",
+      "notice": "Public-domain NOAA footage, per file attribution and NOAA Ocean Exploration media kit; credit NOAA Ocean Exploration. Separate from CC0."
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "NOAA Ocean Exploration",
+      "exactSource": {
+        "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Graneledone_boreopacifica_seafloor.webm",
+        "rights": "https://oceanexplorer.noaa.gov/about/media-kit/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": false,
+      "derivedFrom": "noaa-seafloor-octopus@1",
+      "transform": "video only; timestamps rebased to 0; 720p H.264/yuv420p MP4"
+    },
+    "technical": {
+      "codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "hasAudio": false,
+      "startTimeSeconds": 0
+    },
+    "file": {
+      "driveId": "1keV4Hm9iNDJycfkJflK5F5cw6VexXUKu",
+      "name": "noaa-seafloor-octopus--v2.mp4",
+      "bytes": 18270116,
+      "sha256": "c22111172ede87255485f344db90f42838b9469df87b4e0981b8965a64754c2a"
+    },
+    "durationMs": 60194,
+    "reviewEvidence": "Reviewed individual NOAA attribution and sampled the scene; silent H.264 copy decoded, zero start timestamp and Drive hash verified."
+  },
+  {
+    "id": "noaa-medusa",
+    "v": 2,
+    "title": "Deep sea: psychedelic medusa",
+    "kind": "video",
+    "tags": [
+      "nature",
+      "marine",
+      "abstract",
+      "underwater"
+    ],
+    "notes": "Small radial jellyfish in dark blue water around 24 s; reframe for mobile. Silent H.264 landscape edit copy.",
+    "rights": {
+      "basis": "custom",
+      "commercial": true,
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "credit": "NOAA Ocean Exploration — Deep sea: psychedelic medusa (silent 720p edit copy, timing rebased)",
+      "source": "https://commons.wikimedia.org/wiki/File:Okeanos_Explorer_PR_and_USVI_Dive_8-_Psychedelic_Medusa-NOAA-1280x720.webm",
+      "notice": "Public-domain NOAA footage, per file attribution and NOAA Ocean Exploration media kit; credit NOAA Ocean Exploration. Separate from CC0."
+    },
+    "status": "approved",
+    "provenance": {
+      "creator": "NOAA Ocean Exploration",
+      "exactSource": {
+        "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Okeanos_Explorer_PR_and_USVI_Dive_8-_Psychedelic_Medusa-NOAA-1280x720.webm",
+        "rights": "https://oceanexplorer.noaa.gov/about/media-kit/"
+      },
+      "collection": "studio-library-02",
+      "downloadedOriginal": false,
+      "derivedFrom": "noaa-medusa@1",
+      "transform": "video only; timestamps rebased to 0; 720p H.264/yuv420p MP4"
+    },
+    "technical": {
+      "codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "hasAudio": false,
+      "startTimeSeconds": 0
+    },
+    "file": {
+      "driveId": "1SJbb5s_aKGaNxvHAJXddpX8dE4NYY2ga",
+      "name": "noaa-medusa--v2.mp4",
+      "bytes": 19668864,
+      "sha256": "e296324d92432f175ef917152c4fed0889120957ba6ef1d5620801f30f967327"
+    },
+    "durationMs": 67568,
+    "reviewEvidence": "Reviewed individual NOAA attribution and sampled the scene; silent H.264 copy decoded, zero start timestamp and Drive hash verified."
   }
 ]

@@ -4,6 +4,7 @@ Independent studio asset warehouse for Media Factory. The Git repository is the
 catalog, decision trail, and tool; private Google Drive stores the original
 bytes. Use the two example briefs as cross-genre templates, not as publishing
 plans. See [operator workflow](docs/warehouse.md) and [source review](docs/sources.md).
+See also [Studio Library 02](docs/collections/studio-library-02.md) for the expanded source collection.
 
 ## Start with an actual brief
 
