@@ -1,0 +1,19 @@
+{
+  "comment": "Licences allowed for media synchronised to video. Edit this file to change the policy; lock re-checks every entry against it.",
+  "allow": {
+    "CC0-1.0": { "attribution": "optional" },
+    "LicenseRef-PDM-1.0": { "attribution": "optional" },
+    "LicenseRef-PD-USGov": { "attribution": "optional" },
+    "LicenseRef-PD": { "attribution": "optional", "warning": "public-domain claim without a specific mark; read the file page before locking" },
+    "CC-BY-2.0": { "attribution": "required" },
+    "CC-BY-2.5": { "attribution": "required" },
+    "CC-BY-3.0": { "attribution": "required" },
+    "CC-BY-4.0": { "attribution": "required" }
+  },
+  "blockedReasons": {
+    "SA": "ShareAlike: synchronising to video makes the whole video ShareAlike",
+    "NC": "NonCommercial: not usable on monetised channels",
+    "ND": "NoDerivatives: trimming and mixing are adaptations",
+    "unknown": "licence could not be identified"
+  }
+}

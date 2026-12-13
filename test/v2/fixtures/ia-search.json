@@ -1,0 +1,23 @@
+{
+  "responseHeader": {
+    "status": 0
+  },
+  "response": {
+    "numFound": 2,
+    "start": 0,
+    "docs": [
+      {
+        "identifier": "household-foley-2019",
+        "title": "Household foley",
+        "creator": "Ada Recordist",
+        "licenseurl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "identifier": "nc-sounds",
+        "title": "NC sounds",
+        "creator": "Bob",
+        "licenseurl": "http://creativecommons.org/licenses/by-nc/3.0/"
+      }
+    ]
+  }
+}

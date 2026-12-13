@@ -1,1 +1,1 @@
-{"name":"odysseus-media-storage","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"test":"node --test","warehouse":"node src/cli.mjs"}}
+{"name":"odysseus-media-storage","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"test":"node --test","warehouse":"node src/cli.mjs","odysseus":"node src/v2/cli.mjs"}}

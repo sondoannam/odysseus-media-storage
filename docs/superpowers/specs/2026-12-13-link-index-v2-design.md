@@ -62,7 +62,7 @@ that a person decides what is approved.
  └─────┬───────┘
        │ resolve (cache → archive → provider, verify against the pin)
  ┌─────▼───────┐
- │ 3. Packet   │  files/ + source-manifest.json + CREDITS.txt
+ │ 3. Packet   │  sources/ + source-manifest.json + CREDITS.txt
  └─────────────┘   → audio-mix cue sheet uses local paths
 ```
 
@@ -164,18 +164,18 @@ upstream file is a new version and needs a new lock.
 
 ```
 <dir>/
-  files/<slot>--<provider>-<providerId>.<ext>
+  sources/<slot>--<provider>-<providerId>.<ext>
   source-manifest.json   # per asset: ref, landingUrl, licence id/url, attribution,
                          # acquisition method, retrievedAt, sha256, bytes
   CREDITS.txt            # ready-to-paste credit lines, CC BY first
   LICENSE-NOTICES.txt    # full notices when a licence requires them
 ```
 
-The audio-mix cue sheet then points at `files/…` with relative paths, which it
+The audio-mix cue sheet then points at `sources/…` with relative paths, which it
 already supports. `source-manifest.json` carries the same facts the Phase 2
 evidence packet records (upstream route, licence, acquisition method,
-SHA-256); the exact field names will be aligned with that packet during
-implementation.
+SHA-256), and the `sources/` folder name matches that packet. Phase 1's field
+names are documented in [the v2 guide](../../v2.md).
 
 **Link rot and the archive.** Previews and pages disappear, and the local
 cache is one machine's disk, so neither makes a lock reproducible. Every lock
