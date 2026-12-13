@@ -58,9 +58,9 @@ that a person decides what is approved.
  └─────┬───────┘
        │ search / shortlist / audition (provider preview URL)
  ┌─────▼───────┐
- │ 2. Lock     │  production lock: id@version + rights snapshot
+ │ 2. Lock     │  id@version + rights snapshot; download once, pin sha256, archive
  └─────┬───────┘
-       │ resolve (download once, verify, pin sha256)
+       │ resolve (cache → archive → provider, verify against the pin)
  ┌─────▼───────┐
  │ 3. Packet   │  files/ + source-manifest.json + CREDITS.txt
  └─────────────┘   → audio-mix cue sheet uses local paths
@@ -100,18 +100,21 @@ truth.
 }
 ```
 
-States separate machine checks from the owner's judgment:
+States separate machine checks from the owner's judgment, and only move
+forward in this order:
 
 | State | Meaning | Who sets it |
 | --- | --- | --- |
 | `indexed` | Ingested; licence id read from the provider | ingest |
-| `licence-ok` | Licence is on the allowlist and the attribution is complete | `check` |
-| `auditioned` | The owner listened and wants it available for locks | owner |
+| `licence-ok` | Licence is on the allowlist and the attribution is complete | policy check (run by ingest and by `check`) |
+| `auditioned` | The owner listened and wants it available for locks; only reachable from `licence-ok` | owner |
 | `retired` | Link gone, licence changed, or the owner rejected it | `check` or owner |
 
 `lock` accepts `licence-ok` and `auditioned`, and warns on `licence-ok` so an
-unheard asset is never locked by accident. This replaces v1's single
-self-attested `approved`.
+unheard asset is never locked by accident. It does not trust the state alone:
+`lock` runs the policy check again on every entry against the current
+`policy/licences.json`, and refuses an entry whose licence is blocked or whose
+attribution is incomplete. This replaces v1's single self-attested `approved`.
 
 **Tags.** v1 already has 98 free-text tags for 61 assets, which will not
 scale to thousands. v2 keeps the provider's tags verbatim
@@ -122,7 +125,14 @@ matched.
 
 ### 2. Lock
 
-Same idea as v1, with the rights snapshot taken from the index record:
+Same idea as v1, with the rights snapshot taken from the index record. The
+bytes are fixed at lock time, not later: `lock` downloads each file once
+through the provider adapter, computes its SHA-256, stores it in the local
+cache and the archive (see below), and writes the hash into the lock together
+with the rights snapshot. A file swapped upstream after that moment can never
+be picked up under the same ref. Where the provider exposes its own file
+fingerprint (Wikimedia Commons gives a SHA-1 and timestamp per file revision),
+the index records it and `lock` refuses bytes that do not match it.
 
 ```jsonc
 {
@@ -131,7 +141,8 @@ Same idea as v1, with the rights snapshot taken from the index record:
   "entries": [
     { "slot": "bed", "ref": "freesound:523411@1",
       "licence": { "id": "CC-BY-4.0", "attribution": "…", "checkedAt": "2026-12-13" },
-      "sha256": null }                    // filled by resolve, then frozen
+      "sha256": "…", "bytes": 4518236,    // pinned by lock, never changed
+      "archived": true }
   ]
 }
 ```
@@ -143,11 +154,11 @@ upstream file is a new version and needs a new lock.
 
 `odysseus resolve <lock> --out <dir>`:
 
-1. For each entry, look in the local content-addressed cache
-   (`$ODYSSEUS_CACHE`, default `~/.cache/odysseus/sha256/<hash>`).
-2. On a miss, download the original through the provider adapter into a
-   scratch directory. The first successful download pins `sha256` and `bytes`
-   in the lock. Later resolves must match the pin or fail with the exact ref.
+1. For each entry, take the file from the first place that has it: the local
+   content-addressed cache (`$ODYSSEUS_CACHE`, default
+   `~/.cache/odysseus/sha256/<hash>`), then the archive, then the provider.
+2. Verify `sha256` and `bytes` against the lock. A mismatch from any source
+   fails with the exact ref; resolve never re-pins.
 3. Write the packet atomically (scratch dir, then rename; refuse an existing
    target, as v1 does):
 
@@ -166,11 +177,16 @@ evidence packet records (upstream route, licence, acquisition method,
 SHA-256); the exact field names will be aligned with that packet during
 implementation.
 
-**Link rot.** Previews and pages disappear. A resolved file can optionally be
-copied to a private archive (`--archive rclone:<remote>` reusing v1's rclone
-path, or the factory's MinIO later). Only locked assets are archived, never
-the whole index, and the archive location is kept in a private overlay file
-(`*.local.json`, already ignored), not in the public index.
+**Link rot and the archive.** Previews and pages disappear, and the local
+cache is one machine's disk, so neither makes a lock reproducible. Every lock
+therefore copies its files into a durable private archive, keyed by SHA-256
+(an rclone remote reusing v1's rclone path, or the factory's MinIO later).
+`lock` refuses to run when no archive is configured, unless it is given
+`--draft`; a draft lock is marked `"archived": false`, and resolving it prints
+that it is not reproducible. Only locked assets are archived, never the whole
+index, and the archive location is kept in a private overlay file
+(`*.local.json`, already ignored), not in the public index. `doctor` checks
+that every non-draft lock's hashes are present in the archive.
 
 ## Licence policy (default)
 
@@ -214,8 +230,8 @@ odysseus ingest <provider> --query "train interior" [--limit 200]
 odysseus search "night train ambience" [--kind ambience] [--licence cc0,cc-by]
 odysseus audition <id>             # prints/streams the provider preview URL
 odysseus review <id> --auditioned|--retire [--note …]
-odysseus lock <spec.json> --out <lock.json>
-odysseus resolve <lock.json> --out <dir> [--archive <remote>]
+odysseus lock <spec.json> --out <lock.json> [--draft]
+odysseus resolve <lock.json> --out <dir>
 odysseus check [--provider …]      # link rot, licence drift, policy changes
 odysseus doctor                    # index, cache and lock consistency
 ```
@@ -252,10 +268,11 @@ render starts.
 
 ## Phases
 
-1. **Audio core:** index format, policy, Freesound and Commons adapters,
-   search, lock, resolve, packet; one real cue sheet mixed from a packet.
-2. **Audio breadth:** Openverse, Sonniss bundles, `check` and `doctor`, CI,
-   v1 migration.
+1. **Audio core:** index format, licence policy and its check (run at ingest
+   and at lock), Freesound and Commons adapters, search, lock with archive,
+   resolve, packet; one real cue sheet mixed from a packet.
+2. **Audio breadth:** Openverse, Sonniss bundles, the `check` command for link
+   rot and licence drift, `doctor`, CI, v1 migration.
 3. **Picture:** Pexels, Pixabay, NASA/NOAA footage and plates.
 4. **Music:** curated music sources with Content ID notes.
 
