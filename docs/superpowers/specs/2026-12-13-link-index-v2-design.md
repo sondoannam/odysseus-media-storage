@@ -125,24 +125,49 @@ matched.
 
 ### 2. Lock
 
-Same idea as v1, with the rights snapshot taken from the index record. The
-bytes are fixed at lock time, not later: `lock` downloads each file once
-through the provider adapter, computes its SHA-256, stores it in the local
-cache and the archive (see below), and writes the hash into the lock together
-with the rights snapshot. A file swapped upstream after that moment can never
-be picked up under the same ref. Where the provider exposes its own file
-fingerprint (Wikimedia Commons gives a SHA-1 and timestamp per file revision),
-the index records it and `lock` refuses bytes that do not match it.
+Same idea as v1, but the rights snapshot is taken from the provider at lock
+time, not from the index. For every entry `lock`:
+
+1. Re-reads the file's current licence, attribution and fingerprint from the
+   provider adapter. If the licence id or the fingerprint differs from the
+   index record, it refuses: the change becomes a new version through ingest,
+   which the owner reviews again. A provider correcting CC BY to CC BY-NC after
+   ingest is therefore caught at lock, not only by `check`.
+2. Runs the policy check on that fresh licence against the current
+   `policy/licences.json`.
+3. Downloads the file once, computes its SHA-256 and size, and stores the bytes
+   in the local cache and the archive (see below).
+
+**One byte identity per version.** Where the provider exposes its own file
+fingerprint (Wikimedia Commons gives a SHA-1 and timestamp per file revision;
+the Internet Archive gives a SHA-1 per file), the index records it and `lock`
+refuses bytes that do not match it. Where a provider has none, the first lock
+writes its SHA-256 into the index record (`fingerprint.sha256`), and every later
+lock of the same `id@version` must match it. Different bytes are a new version,
+never the same ref. A file swapped upstream can therefore never be picked up
+under an existing ref.
+
+The lock carries everything `resolve` writes, so `resolve` reads only the lock
+and never the index:
 
 ```jsonc
 {
+  "odysseusLock": 2,
   "production": "fpc-r2",
-  "createdAt": "2026-12-20",
+  "createdAt": "2026-12-20T09:00:00Z",
+  "draft": false, "archived": true,
   "entries": [
-    { "slot": "bed", "ref": "freesound:523411@1",
-      "licence": { "id": "CC-BY-4.0", "attribution": "…", "checkedAt": "2026-12-13" },
+    { "slot": "bed", "use": "under the intro", "ref": "commons:123456@1",
+      "title": "Night train passing", "kind": "audio",
+      "provider": "commons", "providerId": "123456",
+      "landingUrl": "https://commons.wikimedia.org/wiki/File:…",
+      "retrieval": { "method": "direct", "url": "https://upload.wikimedia.org/…" },
+      "author": { "name": "…" },
+      "licence": { "id": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0",
+                   "attribution": "…", "checkedAt": "2026-12-20T09:00:00Z",
+                   "providerRevision": "2021-05-04T10:00:00Z" },
       "sha256": "…", "bytes": 4518236,    // pinned by lock, never changed
-      "archived": true }
+      "ext": "ogg", "retrievedAt": "2026-12-20T09:00:00Z" }
   ]
 }
 ```
@@ -152,7 +177,7 @@ upstream file is a new version and needs a new lock.
 
 ### 3. Resolve and packet
 
-`odysseus resolve <lock> --out <dir>`:
+`odysseus resolve <lock> <dir>` reads only the lock:
 
 1. For each entry, take the file from the first place that has it: the local
    content-addressed cache (`$ODYSSEUS_CACHE`, default
