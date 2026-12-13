@@ -1,0 +1,203 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 1001,
+        "ns": 6,
+        "title": "File:Rain on a tin roof.ogg",
+        "index": 1,
+        "imageinfo": [
+          {
+            "timestamp": "2021-05-04T10:00:00Z",
+            "size": 35,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Rain%20on%20a%20tin%20roof.ogg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File%3ARain_on_a_tin_roof.ogg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=1001",
+            "sha1": "fff705343ce399ce05b773b8c54980b83970e46e",
+            "mime": "application/ogg",
+            "mediatype": "AUDIO",
+            "metadata": [
+              {
+                "name": "length",
+                "value": 42.5
+              }
+            ],
+            "extmetadata": {
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page"
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Example\">Example Recordist</a>",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page"
+              },
+              "Categories": {
+                "value": "Sounds of rain|Field recordings",
+                "source": "commons-desc-page"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 1002,
+        "ns": 6,
+        "title": "File:Night train passing.ogg",
+        "index": 2,
+        "imageinfo": [
+          {
+            "timestamp": "2021-05-04T10:00:00Z",
+            "size": 36,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Night%20train%20passing.ogg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File%3ANight_train_passing.ogg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=1002",
+            "sha1": "a95eb680609bef11b6e800a3080cf1caa97bf31d",
+            "mime": "application/ogg",
+            "mediatype": "AUDIO",
+            "metadata": [
+              {
+                "name": "length",
+                "value": 42.5
+              }
+            ],
+            "extmetadata": {
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page"
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<span class=\"fn\">Nguy&#7877;n &amp; Co</span>",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page"
+              },
+              "Categories": {
+                "value": "Sounds of trains|Railway sounds",
+                "source": "commons-desc-page"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 1003,
+        "ns": 6,
+        "title": "File:Market crowd.ogg",
+        "index": 3,
+        "imageinfo": [
+          {
+            "timestamp": "2021-05-04T10:00:00Z",
+            "size": 22,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Market%20crowd.ogg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File%3AMarket_crowd.ogg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=1003",
+            "sha1": "fe50ff8e2882dd179d814e282681822f7d90c654",
+            "mime": "application/ogg",
+            "mediatype": "AUDIO",
+            "metadata": [
+              {
+                "name": "length",
+                "value": 42.5
+              }
+            ],
+            "extmetadata": {
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page"
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Someone",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page"
+              },
+              "Categories": {
+                "value": "Crowds",
+                "source": "commons-desc-page"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 1004,
+        "ns": 6,
+        "title": "File:Old clock ticking.ogg",
+        "index": 4,
+        "imageinfo": [
+          {
+            "timestamp": "2021-05-04T10:00:00Z",
+            "size": 24,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Old%20clock%20ticking.ogg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File%3AOld_clock_ticking.ogg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=1004",
+            "sha1": "e7fe8a705c9a5a0932c8db1f6bba97463880cdbb",
+            "mime": "application/ogg",
+            "mediatype": "AUDIO",
+            "metadata": [
+              {
+                "name": "length",
+                "value": 42.5
+              }
+            ],
+            "extmetadata": {
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Unknown author",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page"
+              },
+              "Categories": {
+                "value": "Clocks",
+                "source": "commons-desc-page"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

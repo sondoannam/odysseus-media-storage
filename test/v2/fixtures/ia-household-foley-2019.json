@@ -1,0 +1,47 @@
+{
+  "created": 1700000000,
+  "server": "ia800000.us.archive.org",
+  "dir": "/1/items/household-foley-2019",
+  "metadata": {
+    "identifier": "household-foley-2019",
+    "mediatype": "audio",
+    "title": "Household foley",
+    "creator": [
+      "Ada Recordist"
+    ],
+    "subject": "foley; door; footsteps",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "files": [
+    {
+      "name": "door knock.mp3",
+      "source": "original",
+      "format": "VBR MP3",
+      "size": "20",
+      "md5": "x",
+      "sha1": "07938bc404b096bfcc2a3616f8279a4ea5d09256",
+      "title": "Door knock",
+      "length": "00:03"
+    },
+    {
+      "name": "steps/footsteps wood.mp3",
+      "source": "original",
+      "format": "VBR MP3",
+      "size": "19",
+      "md5": "x",
+      "sha1": "eb7031567077a29a8e40f297b6aa986401d6acee",
+      "length": "12.25"
+    },
+    {
+      "name": "door knock.ogg",
+      "source": "derivative",
+      "format": "Ogg Vorbis",
+      "original": "door knock.mp3"
+    },
+    {
+      "name": "household-foley-2019_meta.xml",
+      "source": "original",
+      "format": "Metadata"
+    }
+  ]
+}

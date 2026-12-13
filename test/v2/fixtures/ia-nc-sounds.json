@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "identifier": "nc-sounds",
+    "mediatype": "audio",
+    "title": "NC sounds",
+    "creator": "Bob",
+    "licenseurl": "http://creativecommons.org/licenses/by-nc/3.0/"
+  },
+  "files": [
+    {
+      "name": "nc.mp3",
+      "source": "original",
+      "format": "VBR MP3",
+      "size": "24",
+      "md5": "x",
+      "sha1": "d88d904aaccbdd96722b67213e350f8d7b3ded14",
+      "length": "5"
+    }
+  ]
+}
