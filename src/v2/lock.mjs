@@ -4,6 +4,7 @@
 import { checkLicence } from './policy.mjs';
 import { findRecord } from './index-store.mjs';
 import { sha1, sha256 } from './store.mjs';
+import { provider as providerByName } from './providers/index.mjs';
 
 const SLOT = /^[a-z0-9][a-z0-9-]{0,62}$/;
 const PRODUCTION = /^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$/;
@@ -28,27 +29,44 @@ export function checkSpec(spec) {
 
 /**
  * spec: { production, slots: [{ slot, ref, use? }] }
- * Returns { lock, warnings }.
+ * Returns { lock, warnings, pins }. pins are first SHA-256 pins for versions whose
+ * provider gives no fingerprint; save them into the index with applyPins.
  */
-export async function lock(spec, { index, policy, client, cache, archive, draft = false, now = new Date() }) {
+export async function lock(spec, { index, policy, client, cache, archive, draft = false, now = new Date(), providers = providerByName }) {
   checkSpec(spec);
   if (!draft && !archive) throw Error('no archive configured in odysseus.local.json; set one, or lock with --draft');
   const warnings = [];
   const entries = [];
+  const pins = [];
   for (const s of spec.slots) {
     const r = findRecord(index, s.ref);
     const ref = `${r.id}@${r.version}`;
     if (!['licence-ok', 'auditioned'].includes(r.state)) throw Error(`${s.slot}: ${ref} is ${r.state}; only licence-ok or auditioned can be locked`);
     if (r.state === 'licence-ok') warnings.push(`${s.slot}: ${ref} has not been auditioned yet`);
-    const verdict = checkLicence(r, policy);
+
+    // The rights snapshot comes from the provider now, not from the index.
+    const live = await providers(r.provider).fetchRecord(client, r.providerId, { kind: r.kind, now });
+    if (!live) throw Error(`${s.slot}: ${ref} is no longer at ${r.provider}; pick a replacement`);
+    if (live.licence.id !== r.licence.id) {
+      throw Error(`${s.slot}: ${ref} licence changed upstream from ${r.licence.id} to ${live.licence.id}; ingest it again and review the new version`);
+    }
+    if (r.fingerprint?.sha1 && live.fingerprint?.sha1 && live.fingerprint.sha1 !== r.fingerprint.sha1) {
+      throw Error(`${s.slot}: ${ref} file changed upstream; ingest it again and review the new version`);
+    }
+    const current = { ...r, author: live.author, licence: live.licence };
+    const verdict = checkLicence(current, policy);
     if (!verdict.ok) throw Error(`${s.slot}: ${ref} fails the current licence policy: ${verdict.reasons.join('; ')}`);
     warnings.push(...verdict.warnings.map((w) => `${s.slot}: ${w}`));
 
     const buf = await client.getBytes(r.retrieval.url);
-    if (r.fingerprint?.sha1 && sha1(buf) !== r.fingerprint.sha1) {
-      throw Error(`${s.slot}: the file at ${r.retrieval.url} no longer matches the indexed SHA-1; ingest it again and review the new version`);
-    }
     const hash = sha256(buf);
+    if (r.fingerprint?.sha1) {
+      if (sha1(buf) !== r.fingerprint.sha1) throw Error(`${s.slot}: the file at ${r.retrieval.url} no longer matches the indexed SHA-1; ingest it again and review the new version`);
+    } else if (r.fingerprint?.sha256) {
+      if (hash !== r.fingerprint.sha256) throw Error(`${s.slot}: ${ref} was first locked with other bytes; the same ref never names two files, so ingest it again as a new version`);
+    } else if (!pins.some((p) => p.ref === ref)) {
+      pins.push({ ref, id: r.id, version: r.version, sha256: hash });
+    }
     cache.put(buf);
     if (!draft) archive.put(hash, buf);
     entries.push({
@@ -61,8 +79,14 @@ export async function lock(spec, { index, policy, client, cache, archive, draft 
       providerId: r.providerId,
       landingUrl: r.landingUrl,
       retrieval: { method: r.retrieval.method, url: r.retrieval.url },
-      author: r.author,
-      licence: { id: r.licence.id, url: r.licence.url, attribution: r.licence.attribution, checkedAt: r.licence.checkedAt },
+      author: live.author,
+      licence: {
+        id: live.licence.id,
+        url: live.licence.url,
+        attribution: live.licence.attribution,
+        checkedAt: now.toISOString(),
+        providerRevision: live.fingerprint?.providerTimestamp ?? live.fingerprint?.sha1 ?? null,
+      },
       reviewState: r.state,
       sha256: hash,
       bytes: buf.length,
@@ -82,7 +106,16 @@ export async function lock(spec, { index, policy, client, cache, archive, draft 
       entries,
     },
     warnings,
+    pins,
   };
+}
+
+/** Record first pins in the index so later locks of the same version must match. */
+export function applyPins(records, pins) {
+  return records.map((r) => {
+    const pin = pins.find((p) => p.id === r.id && p.version === r.version);
+    return pin ? { ...r, fingerprint: { ...(r.fingerprint || {}), sha256: pin.sha256 } } : r;
+  });
 }
 
 export function checkLock(l) {

@@ -12,11 +12,11 @@ import * as archiveOrg from '../../src/v2/providers/archive-org.mjs';
 import { review, retag, replace } from '../../src/v2/review.mjs';
 import { searchIndex } from '../../src/v2/search.mjs';
 import { cacheStore, dirArchive, rcloneArchive, sha256 } from '../../src/v2/store.mjs';
-import { lock } from '../../src/v2/lock.mjs';
+import { lock, applyPins } from '../../src/v2/lock.mjs';
 import { resolve } from '../../src/v2/resolve.mjs';
 import { doctor } from '../../src/v2/doctor.mjs';
 import { makeClient } from '../../src/v2/http.mjs';
-import { client, fakeFetch, blob, tmp, ROOT } from './helpers.mjs';
+import { client, fakeFetch, blob, fixture, tmp, ROOT } from './helpers.mjs';
 
 const policy = loadPolicy(join(ROOT, 'policy/licences.json'));
 const vocabulary = loadVocabulary(join(ROOT, 'vocabulary/tags.json'));
@@ -190,6 +190,9 @@ test('lock pins SHA-256 and size, archives the bytes and copies the credits', as
   assert.match(door.licence.attribution, /Ada Recordist/);
   assert.ok(archive.has(rain.sha256) && archive.has(door.sha256));
   assert.ok(cache.get(door.sha256));
+  assert.equal(rain.licence.checkedAt, NOW.toISOString());
+  assert.equal(rain.licence.providerRevision, '2021-05-04T10:00:00Z');
+  assert.equal(rain.landingUrl, 'https://commons.wikimedia.org/wiki/File%3ARain_on_a_tin_roof.ogg');
   assert.equal(warnings.filter((w) => /not been auditioned/.test(w)).length, 2);
 });
 
@@ -213,6 +216,34 @@ test('lock refuses no archive, blocked states, changed files and a stricter poli
 
   await assert.rejects(lock({ ...spec, slots: [spec.slots[0], spec.slots[0]] }, { index, policy, client: c, cache, draft: true }), /appears twice/);
   await assert.rejects(lock({ ...spec, production: '../x' }, { index, policy, client: c, cache, draft: true }), /simple name/);
+});
+
+test('lock re-reads the licence from the provider and refuses an upstream change', async () => {
+  const index = await indexed();
+  const changed = fixture('commons-search.json');
+  const train = changed.query.pages.find((p) => p.pageid === 1002).imageinfo[0].extmetadata;
+  train.LicenseUrl.value = 'https://creativecommons.org/licenses/by-nc/4.0';
+  train.License.value = 'cc-by-nc-4.0';
+  const { client: c } = client({ 'pageids=1002': changed });
+  const trainSpec = { production: 'ep-test', slots: [{ slot: 'train', ref: 'commons:1002@1' }] };
+  await assert.rejects(lock(trainSpec, { index, policy, client: c, cache: cacheStore(tmp()), draft: true }), /licence changed upstream from CC-BY-4.0 to CC-BY-NC-4.0/);
+
+  const gone = { query: { pages: [] } };
+  const { client: c2 } = client({ 'pageids=1002': gone });
+  await assert.rejects(lock(trainSpec, { index, policy, client: c2, cache: cacheStore(tmp()), draft: true }), /no longer at commons/);
+});
+
+test('without a provider fingerprint the first lock pins the bytes for that version', async () => {
+  const index = (await indexed()).map((r) => (r.id === 'commons:1001' ? { ...r, fingerprint: {} } : r));
+  const rainSpec = { production: 'ep-test', slots: [{ slot: 'rain', ref: 'commons:1001@1' }] };
+  const first = await lock(rainSpec, { index, policy, client: client().client, cache: cacheStore(tmp()), draft: true, now: NOW });
+  assert.deepEqual(first.pins.map((p) => [p.ref, p.sha256]), [['commons:1001@1', sha256(blob('rain.ogg'))]]);
+  const pinned = applyPins(index, first.pins);
+  assert.equal(findRecord(pinned, 'commons:1001@1').fingerprint.sha256, sha256(blob('rain.ogg')));
+  const again = await lock(rainSpec, { index: pinned, policy, client: client().client, cache: cacheStore(tmp()), draft: true, now: NOW });
+  assert.deepEqual(again.pins, []);
+  const { client: swapped } = client({ 'Rain%20on': Buffer.from('other bytes') });
+  await assert.rejects(lock(rainSpec, { index: pinned, policy, client: swapped, cache: cacheStore(tmp()), draft: true }), /never names two files/);
 });
 
 test('resolve writes the packet with manifest, credits and notices', async () => {

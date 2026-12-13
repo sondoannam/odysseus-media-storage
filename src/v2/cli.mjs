@@ -13,7 +13,7 @@ import { ingest } from './ingest.mjs';
 import { searchIndex } from './search.mjs';
 import { review, retag, replace } from './review.mjs';
 import { cacheStore, loadArchive } from './store.mjs';
-import { lock } from './lock.mjs';
+import { lock, applyPins } from './lock.mjs';
 import { resolve } from './resolve.mjs';
 import { doctor } from './doctor.mjs';
 import { writeNew, json } from './fsutil.mjs';
@@ -105,10 +105,12 @@ async function main(argv) {
       const spec = readJson(p[0]);
       const out = o.out || at('locks', `${spec.production}.json`);
       if (existsSync(out)) throw Error(`${out} already exists; locks are never overwritten`);
-      const { lock: l, warnings } = await lock(spec, {
-        index: loadIndex(INDEX), policy: policy(), client: makeClient(), cache: cacheStore(), archive: archive(), draft: o.draft,
+      const index = loadIndex(INDEX);
+      const { lock: l, warnings, pins } = await lock(spec, {
+        index, policy: policy(), client: makeClient(), cache: cacheStore(), archive: archive(), draft: o.draft,
       });
       writeNew(out, json(l));
+      if (pins.length) saveIndex(applyPins(index, pins), INDEX);
       print({ lock: out, entries: l.entries.length, archived: l.archived, warnings });
       break;
     }

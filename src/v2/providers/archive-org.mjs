@@ -79,3 +79,11 @@ export async function search(client, query, { limit = 20, kind = 'audio', now = 
   }
   return out;
 }
+
+/** Current state of one file ("identifier/path"), or null if the item no longer lists it. */
+export async function fetchRecord(client, providerId, { kind = 'audio', now = new Date() } = {}) {
+  const identifier = providerId.slice(0, providerId.indexOf('/'));
+  if (!identifier) throw Error(`bad Internet Archive id ${providerId}`);
+  const item = await client.getJson(metadataUrl(identifier));
+  return toRecords(item, { kind, checkedAt: now.toISOString() }).find((r) => r.providerId === providerId) ?? null;
+}

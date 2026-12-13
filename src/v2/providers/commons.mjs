@@ -13,6 +13,13 @@ const META_FIELDS = [
 export const name = 'commons';
 export const label = 'Wikimedia Commons';
 
+const IMAGEINFO = {
+  prop: 'imageinfo',
+  iiprop: 'url|size|mime|mediatype|sha1|timestamp|extmetadata|metadata',
+  iiextmetadatafilter: META_FIELDS.join('|'),
+  iiextmetadatalanguage: 'en',
+};
+
 export function searchUrl(query, { limit = 20, kind = 'audio' } = {}) {
   const p = new URLSearchParams({
     action: 'query',
@@ -22,13 +29,13 @@ export function searchUrl(query, { limit = 20, kind = 'audio' } = {}) {
     gsrnamespace: '6',
     gsrsearch: `${query} filetype:${FILETYPE[kind] ?? kind}`,
     gsrlimit: String(Math.min(limit, 50)),
-    prop: 'imageinfo',
-    iiprop: 'url|size|mime|mediatype|sha1|timestamp|extmetadata|metadata',
-    iiextmetadatafilter: META_FIELDS.join('|'),
-    iiextmetadatalanguage: 'en',
+    ...IMAGEINFO,
   });
   return `${API}?${p}`;
 }
+
+export const recordUrl = (pageid) =>
+  `${API}?${new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', pageids: String(pageid), ...IMAGEINFO })}`;
 
 const metaValue = (em, key) => (em?.[key]?.value == null ? '' : String(em[key].value));
 
@@ -83,4 +90,11 @@ export async function search(client, query, { limit = 20, kind = 'audio', now = 
     .sort((a, b) => (a.index ?? 0) - (b.index ?? 0))
     .map((p) => toRecord(p, { checkedAt }))
     .filter((r) => r && r.kind === kind);
+}
+
+/** Current state of one file, or null if Commons no longer has it. */
+export async function fetchRecord(client, providerId, { now = new Date() } = {}) {
+  const body = await client.getJson(recordUrl(providerId));
+  const page = (body?.query?.pages ?? []).find((p) => String(p.pageid) === String(providerId));
+  return page ? toRecord(page, { checkedAt: now.toISOString() }) : null;
 }
