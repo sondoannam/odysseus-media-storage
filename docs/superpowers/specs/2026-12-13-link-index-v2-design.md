@@ -213,10 +213,20 @@ Keys come from environment variables and are never committed.
 
 | Provider | Kinds | Access | Notes |
 | --- | --- | --- | --- |
-| Freesound API v2 | sfx, ambience, some music | Token for search and previews; OAuth2 for original downloads | Licence per sound; filter licence in the query to skip NC/SA at ingest |
-| Openverse API | audio (and images later) | Registered client for volume; anonymous is capped | Aggregates Freesound, Jamendo, Wikimedia; terms forbid scraping the catalog, so ingest stays query-driven |
-| Wikimedia Commons API | sfx, ambience, field recordings | No key; descriptive User-Agent | Licence from structured data; generic client name, no personal contact in headers |
+| Wikimedia Commons API | sfx, ambience, field recordings | No key; descriptive User-Agent | Licence and author from file metadata; SHA-1 per file revision; generic client name, no personal contact in headers |
+| Internet Archive | sfx, ambience, music | No key | Licence from the item's `licenseurl`; items without one are blocked; SHA-1 per file |
+| Freesound API v2 | sfx, ambience, some music | API key for search and previews; OAuth2 for original downloads | See the Freesound terms below. Licence per sound; filter licence in the query to skip NC/SA |
+| Openverse API | audio (and images later) | Anonymous use is capped; a registered client lifts it | Aggregates Freesound, Jamendo, Wikimedia; terms forbid scraping the catalog, so use stays query-driven |
 | Sonniss GDC bundles | sfx, ambience | No API; zip archives | Downloading and using a bundle accepts Sonniss's EULA, so the owner downloads bundles himself. Odysseus indexes members of bundles he already has (bundle URL + member path + member SHA-256), and `resolve` extracts one member |
+
+**Freesound terms.** The [API terms](https://freesound.org/help/tos_api/)
+allow only limited intermediate copies, deleted when no longer needed, and no
+full copies of the database; commercial use of the API is negotiated with UPF
+case by case. So Freesound is searched live through the API, and only sounds
+the owner shortlists or auditions become index records. Bulk ingest applies
+to Commons and Internet Archive only. Credentials stay on the owner's machine
+in `.env.local` (already ignored); `odysseus auth freesound` runs the OAuth2
+code flow locally and keeps the token in an ignored file.
 
 Later phases add Pexels and Pixabay (images, footage), NASA and NOAA (public
 domain footage), and dedicated music sources once the Content ID policy is
@@ -268,21 +278,24 @@ render starts.
 
 ## Phases
 
-1. **Audio core:** index format, licence policy and its check (run at ingest
-   and at lock), Freesound and Commons adapters, search, lock with archive,
-   resolve, packet; one real cue sheet mixed from a packet.
-2. **Audio breadth:** Openverse, Sonniss bundles, the `check` command for link
-   rot and licence drift, `doctor`, CI, v1 migration.
+1. **Audio core, no keys:** index format, licence policy and its check (run at
+   ingest and at lock), Wikimedia Commons and Internet Archive adapters,
+   search, review, lock with archive, resolve, packet, `doctor`, CI; one real
+   cue sheet mixed from a packet.
+2. **Audio breadth:** Freesound (live search, OAuth2 originals), Openverse,
+   Sonniss bundles, the `check` command for link rot and licence drift, v1
+   migration.
 3. **Picture:** Pexels, Pixabay, NASA/NOAA footage and plates.
 4. **Music:** curated music sources with Content ID notes.
 
-## Questions for the owner
+## Settled with the owner (2026-12-13)
 
-1. Accounts and keys: Freesound (API key, plus OAuth2 app for originals) and
-   an Openverse client. Only the owner can register them.
-2. Are provider licences (Pixabay, Pexels, Sonniss EULA) acceptable with a
-   flag, or should v2 start with CC0 and CC BY only?
-3. Where should the archive copy of locked files live: Drive via rclone (as
-   v1), or the factory's MinIO?
-4. Should the repository stay public once private Drive ids are out of the
-   index?
+1. Phase 1 uses only sources that need no key. Freesound joins in phase 2 with
+   the owner's own API app.
+2. Phase 1 allows CC0, public domain and CC BY only. Sonniss, Pixabay and
+   Pexels come later with a flag.
+3. The archive is Drive through rclone; a plain directory works for tests and
+   for a second disk. MinIO on the factory host may later act as a cache, not
+   as the archive, because it lives on the same machine.
+4. The repository stays public for now. The v1 catalog's Drive ids point into
+   an owner-only folder, and no credential is ever committed.
